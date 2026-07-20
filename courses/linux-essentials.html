@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A beginner Linux course covering the terminal, files, permissions, packages, processes, services, logs, and a practical project.">
+<meta name="theme-color" content="#071019">
+<title>Linux Essentials Course — DJ Tech Academy</title>
+<link rel="stylesheet" href="../assets/style.css">
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">DJ <span>Tech Academy</span></a>
+    <button class="menu-btn" type="button" aria-label="Open navigation">Menu</button>
+    <nav class="nav-links"><a class="" href="../index.html">Home</a><a class="" href="../linux-commands.html">Linux</a><a class="active" href="../courses.html">Courses</a><a class="" href="../projects.html">Projects</a><a class="" href="../earn-with-tech.html">Earn</a><a class="" href="../resources.html">Resources</a><a class="" href="../about.html">About</a><a class="" href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+
+
+<main><section class="page-hero"><div class="container"><span class="eyebrow">Course · Beginner</span><h1>Linux Essentials</h1><p>Build a reliable command-line foundation through explanation, safe practice, a mini-project, and a quiz.</p><div class="course-meta"><span>8 lessons</span><span>Approx. 3–5 hours</span><span>No account required</span></div></div></section>
+<section class="section"><div class="container lesson-shell">
+<aside class="card lesson-nav"><h3>Course outline</h3><a href="#lesson1">1. Terminal orientation</a><a href="#lesson2">2. Files and directories</a><a href="#lesson3">3. Reading text</a><a href="#lesson4">4. Permissions</a><a href="#lesson5">5. Packages</a><a href="#lesson6">6. Processes</a><a href="#lesson7">7. Services and logs</a><a href="#project">8. Mini-project</a><a href="#quiz">Quiz</a></aside>
+<div>
+<article id="lesson1" class="card"><span class="tag">Lesson 1</span><h2>Terminal orientation</h2><p>The shell accepts commands, launches programs, and connects tools together. Begin by confirming who you are, where you are, and what is present.</p><pre><code>whoami
+pwd
+ls -lah</code></pre><p><b>Practice:</b> Open a terminal and identify your username, home directory, hidden files, and current shell.</p></article><br>
+<article id="lesson2" class="card"><span class="tag">Lesson 2</span><h2>Files and directories</h2><p>Linux treats project organization as a hierarchy rooted at <code>/</code>. Work in a safe practice directory.</p><pre><code>mkdir -p ~/LinuxLab/{notes,scripts,backups}
+cd ~/LinuxLab
+touch notes/day1.txt
+cp notes/day1.txt backups/day1.txt
+ls -R</code></pre><p><b>Safety rule:</b> Do not practice destructive commands in system directories.</p></article><br>
+<article id="lesson3" class="card"><span class="tag">Lesson 3</span><h2>Reading and searching text</h2><pre><code>cat /etc/os-release
+less /etc/services
+grep -n "ssh" /etc/services
+head -n 5 /etc/passwd
+tail -n 5 /etc/passwd</code></pre><p>Use <code>q</code> to exit <code>less</code>. Text tools become especially valuable when troubleshooting logs.</p></article><br>
+<article id="lesson4" class="card"><span class="tag">Lesson 4</span><h2>Permissions</h2><p>Permissions define who can read, write, or execute a file.</p><pre><code>ls -l
+chmod u+x scripts/example.sh
+id</code></pre><p>Use the least privilege required. Avoid applying broad permissions such as <code>777</code> as a default fix.</p></article><br>
+<article id="lesson5" class="card"><span class="tag">Lesson 5</span><h2>Package management</h2><p>Use the package manager designed for your distribution.</p><pre><code># Debian / Ubuntu
+sudo apt update
+sudo apt install htop
+
+# Fedora
+sudo dnf install htop</code></pre><p>Update package metadata before installing and review what a command plans to change.</p></article><br>
+<article id="lesson6" class="card"><span class="tag">Lesson 6</span><h2>Processes and resources</h2><pre><code>ps aux
+top
+free -h
+df -h</code></pre><p>These commands separate CPU, memory, process, and disk pressure during diagnostics.</p></article><br>
+<article id="lesson7" class="card"><span class="tag">Lesson 7</span><h2>Services and logs</h2><pre><code>systemctl --failed
+systemctl status sshd
+journalctl -p warning --since today</code></pre><p>A professional troubleshooting sequence is: confirm the symptom, inspect service state, read logs, make one controlled change, then test again.</p></article><br>
+<article id="project" class="card"><span class="tag">Mini-project</span><h2>Build a system report</h2><p>Create a text report that captures useful troubleshooting information.</p><pre><code>mkdir -p ~/LinuxLab/reports
+{
+  echo "SYSTEM REPORT"
+  date
+  hostnamectl
+  echo
+  df -h
+  echo
+  free -h
+} | tee ~/LinuxLab/reports/system-report.txt</code></pre><p><b>Portfolio connection:</b> Turn this into a reusable diagnostic script and document it in a GitHub repository.</p></article><br>
+<section id="quiz"><h2>Knowledge check</h2><div class="quiz">
+<div class="quiz-question" data-answer="b"><strong>1. Which command confirms your current directory?</strong><div class="quiz-options"><label><input type="radio" name="q1" value="a"> ls</label><label><input type="radio" name="q1" value="b"> pwd</label><label><input type="radio" name="q1" value="c"> ps</label></div><button class="btn quiz-check">Check</button> <span class="quiz-result"></span></div>
+<div class="quiz-question" data-answer="c"><strong>2. Which command is best for reading a long log one screen at a time?</strong><div class="quiz-options"><label><input type="radio" name="q2" value="a"> touch</label><label><input type="radio" name="q2" value="b"> mkdir</label><label><input type="radio" name="q2" value="c"> less</label></div><button class="btn quiz-check">Check</button> <span class="quiz-result"></span></div>
+<div class="quiz-question" data-answer="a"><strong>3. What should you do before destructive disk work?</strong><div class="quiz-options"><label><input type="radio" name="q3" value="a"> Verify the target and maintain a backup</label><label><input type="radio" name="q3" value="b"> Run the command twice</label><label><input type="radio" name="q3" value="c"> Disable logs</label></div><button class="btn quiz-check">Check</button> <span class="quiz-result"></span></div>
+</div></section>
+</div></div></section></main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="../index.html">DJ <span>Tech Academy</span></a>
+      <p>Practical technology education built around real projects, professional workflows, and ethical income opportunities.</p>
+    </div>
+    <div><h4>Learn</h4><a href="../linux-commands.html">Linux Commands</a><a href="../courses.html">Courses</a><a href="../projects.html">Projects</a></div>
+    <div><h4>Build</h4><a href="../resources.html">Resources</a><a href="../earn-with-tech.html">Earn With Tech</a><a href="../contact.html">Contact</a></div>
+    <div><h4>Platform</h4><a href="../about.html">About</a><a href="../sitemap.xml">Sitemap</a><a href="../rss.xml">RSS</a></div>
+  </div>
+  <div class="container footer-bottom">© <span data-year></span> DJ Tech Academy. Educational content only.</div>
+</footer>
+<script src="../assets/app.js"></script>
+
+</body>
+</html>

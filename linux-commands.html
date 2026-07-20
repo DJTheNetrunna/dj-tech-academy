@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Searchable Linux command guide with examples, use cases, safety notes, and income connections.">
+<meta name="theme-color" content="#071019">
+<title>Linux Commands — DJ Tech Academy</title>
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">DJ <span>Tech Academy</span></a>
+    <button class="menu-btn" type="button" aria-label="Open navigation">Menu</button>
+    <nav class="nav-links"><a class="" href="index.html">Home</a><a class="active" href="linux-commands.html">Linux</a><a class="" href="courses.html">Courses</a><a class="" href="projects.html">Projects</a><a class="" href="earn-with-tech.html">Earn</a><a class="" href="resources.html">Resources</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a></nav>
+  </div>
+</header>
+
+
+<main>
+<section class="page-hero"><div class="container">
+<span class="eyebrow">Linux foundations</span><h1>131 essential Linux commands</h1>
+<p>Plain-English explanations, examples, professional use cases, and income connections.</p>
+<div class="notice"><b>Safety:</b> Commands involving deletion, disks, filesystems, firewalls, accounts, or network scanning can cause damage or legal problems. Practice in a virtual machine, verify targets, maintain backups, and test only systems you own or are authorized to manage.</div>
+</div></section>
+<div class="search-wrap"><div class="container search-row">
+<div class="search-box"><span>⌕</span><input id="commandSearch" type="search" placeholder="Search commands, tasks, or services…" autocomplete="off"></div>
+<select id="categoryFilter"><option value="">All categories</option><option>Administration</option><option>Archives</option><option>Automation</option><option>Containers</option><option>Databases</option><option>Development</option><option>Editors</option><option>File Management</option><option>Hardware</option><option>Help</option><option>Navigation</option><option>Networking</option><option>Packages</option><option>Permissions</option><option>Processes</option><option>Search</option><option>Security</option><option>Services</option><option>Shell</option><option>Storage</option><option>Text</option><option>Web</option></select>
+<select id="difficultyFilter"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<span class="result-count" id="resultCount"></span>
+</div></div>
+<section><div class="container command-list">
+<article class="command-card" data-search="pwd navigation beginner print working directory shows the full path of the directory you are currently inside. pwd confirm your location before editing, moving, or deleting files. linux support and server administration." data-category="Navigation" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">001</span><h3>pwd</h3><span class="pill">Navigation</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="pwd">Copy</button></div>
+<p class="command-summary"><strong>Print working directory.</strong> Shows the full path of the directory you are currently inside.</p>
+<pre><code>pwd</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Confirm your location before editing, moving, or deleting files.</p></div><div><span>Income connection</span><p>Linux support and server administration.</p></div></div>
+</article>
+<article class="command-card" data-search="ls navigation beginner list directory contents displays files and folders. ls -lah inspect project files, hidden configuration, permissions, and sizes. it support and hosting maintenance." data-category="Navigation" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">002</span><h3>ls</h3><span class="pill">Navigation</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="ls -lah">Copy</button></div>
+<p class="command-summary"><strong>List directory contents.</strong> Displays files and folders.</p>
+<pre><code>ls -lah</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inspect project files, hidden configuration, permissions, and sizes.</p></div><div><span>Income connection</span><p>IT support and hosting maintenance.</p></div></div>
+</article>
+<article class="command-card" data-search="cd navigation beginner change directory moves the shell into another directory. cd /var/www/html navigate websites, servers, backups, and project folders. web hosting and remote support." data-category="Navigation" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">003</span><h3>cd</h3><span class="pill">Navigation</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="cd /var/www/html">Copy</button></div>
+<p class="command-summary"><strong>Change directory.</strong> Moves the shell into another directory.</p>
+<pre><code>cd /var/www/html</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Navigate websites, servers, backups, and project folders.</p></div><div><span>Income connection</span><p>Web hosting and remote support.</p></div></div>
+</article>
+<article class="command-card" data-search="mkdir file management beginner create directories creates one or more folders. mkdir -p projects/client-site/assets build organized projects, backups, and customer folders. website setup and workstation organization." data-category="File Management" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">004</span><h3>mkdir</h3><span class="pill">File Management</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="mkdir -p projects/client-site/assets">Copy</button></div>
+<p class="command-summary"><strong>Create directories.</strong> Creates one or more folders.</p>
+<pre><code>mkdir -p projects/client-site/assets</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Build organized projects, backups, and customer folders.</p></div><div><span>Income connection</span><p>Website setup and workstation organization.</p></div></div>
+</article>
+<article class="command-card" data-search="touch file management beginner create or update files creates an empty file or updates its timestamp. touch index.html create project files, logs, and placeholders. web development and automation." data-category="File Management" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">005</span><h3>touch</h3><span class="pill">File Management</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="touch index.html">Copy</button></div>
+<p class="command-summary"><strong>Create or update files.</strong> Creates an empty file or updates its timestamp.</p>
+<pre><code>touch index.html</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Create project files, logs, and placeholders.</p></div><div><span>Income connection</span><p>Web development and automation.</p></div></div>
+</article>
+<article class="command-card" data-search="cp file management beginner copy files and folders duplicates files or directories. cp -a website website-backup back up data before upgrades or repairs. backup and migration services." data-category="File Management" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">006</span><h3>cp</h3><span class="pill">File Management</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="cp -a website website-backup">Copy</button></div>
+<p class="command-summary"><strong>Copy files and folders.</strong> Duplicates files or directories.</p>
+<pre><code>cp -a website website-backup</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Back up data before upgrades or repairs.</p></div><div><span>Income connection</span><p>Backup and migration services.</p></div></div>
+</article>
+<article class="command-card" data-search="mv file management beginner move or rename files moves an item or changes its name. mv old.txt new.txt organize customer files and rename assets. data organization and migration." data-category="File Management" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">007</span><h3>mv</h3><span class="pill">File Management</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="mv old.txt new.txt">Copy</button></div>
+<p class="command-summary"><strong>Move or rename files.</strong> Moves an item or changes its name.</p>
+<pre><code>mv old.txt new.txt</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Organize customer files and rename assets.</p></div><div><span>Income connection</span><p>Data organization and migration.</p></div></div>
+</article>
+<article class="command-card" data-search="rm file management intermediate remove files permanently deletes files or directories. rm -i unwanted.txt clean temporary or obsolete files carefully. system cleanup." data-category="File Management" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">008</span><h3>rm</h3><span class="pill">File Management</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="rm -i unwanted.txt">Copy</button></div>
+<p class="command-summary"><strong>Remove files.</strong> Permanently deletes files or directories.</p>
+<pre><code>rm -i unwanted.txt</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Clean temporary or obsolete files carefully.</p></div><div><span>Income connection</span><p>System cleanup.</p></div></div>
+</article>
+<article class="command-card" data-search="rmdir file management beginner remove empty directories deletes an empty folder. rmdir old-folder remove empty project directories. basic system organization." data-category="File Management" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">009</span><h3>rmdir</h3><span class="pill">File Management</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="rmdir old-folder">Copy</button></div>
+<p class="command-summary"><strong>Remove empty directories.</strong> Deletes an empty folder.</p>
+<pre><code>rmdir old-folder</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Remove empty project directories.</p></div><div><span>Income connection</span><p>Basic system organization.</p></div></div>
+</article>
+<article class="command-card" data-search="cat text beginner display file contents prints a text file in the terminal. cat /etc/os-release inspect configuration and system information. diagnostics and linux support." data-category="Text" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">010</span><h3>cat</h3><span class="pill">Text</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="cat /etc/os-release">Copy</button></div>
+<p class="command-summary"><strong>Display file contents.</strong> Prints a text file in the terminal.</p>
+<pre><code>cat /etc/os-release</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inspect configuration and system information.</p></div><div><span>Income connection</span><p>Diagnostics and Linux support.</p></div></div>
+</article>
+<article class="command-card" data-search="less text beginner read long files views text one screen at a time. less /var/log/syslog review large logs efficiently. troubleshooting and security review." data-category="Text" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">011</span><h3>less</h3><span class="pill">Text</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="less /var/log/syslog">Copy</button></div>
+<p class="command-summary"><strong>Read long files.</strong> Views text one screen at a time.</p>
+<pre><code>less /var/log/syslog</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Review large logs efficiently.</p></div><div><span>Income connection</span><p>Troubleshooting and security review.</p></div></div>
+</article>
+<article class="command-card" data-search="head text beginner show the beginning of a file prints the first lines of a file. head -n 20 access.log preview logs, reports, and data files. log analysis." data-category="Text" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">012</span><h3>head</h3><span class="pill">Text</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="head -n 20 access.log">Copy</button></div>
+<p class="command-summary"><strong>Show the beginning of a file.</strong> Prints the first lines of a file.</p>
+<pre><code>head -n 20 access.log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Preview logs, reports, and data files.</p></div><div><span>Income connection</span><p>Log analysis.</p></div></div>
+</article>
+<article class="command-card" data-search="tail text beginner show the end of a file prints the last lines and can follow live changes. tail -f /var/log/nginx/access.log watch server activity and errors in real time. managed hosting and monitoring." data-category="Text" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">013</span><h3>tail</h3><span class="pill">Text</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="tail -f /var/log/nginx/access.log">Copy</button></div>
+<p class="command-summary"><strong>Show the end of a file.</strong> Prints the last lines and can follow live changes.</p>
+<pre><code>tail -f /var/log/nginx/access.log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Watch server activity and errors in real time.</p></div><div><span>Income connection</span><p>Managed hosting and monitoring.</p></div></div>
+</article>
+<article class="command-card" data-search="grep text intermediate search text finds matching text in files or command output. grep -rni error /var/log locate failures and configuration values. diagnostics and incident response." data-category="Text" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">014</span><h3>grep</h3><span class="pill">Text</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="grep -Rni &quot;error&quot; /var/log">Copy</button></div>
+<p class="command-summary"><strong>Search text.</strong> Finds matching text in files or command output.</p>
+<pre><code>grep -Rni "error" /var/log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Locate failures and configuration values.</p></div><div><span>Income connection</span><p>Diagnostics and incident response.</p></div></div>
+</article>
+<article class="command-card" data-search="sort text beginner sort lines orders text alphabetically or numerically. sort names.txt clean reports and organize command output. data cleanup." data-category="Text" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">015</span><h3>sort</h3><span class="pill">Text</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sort names.txt">Copy</button></div>
+<p class="command-summary"><strong>Sort lines.</strong> Orders text alphabetically or numerically.</p>
+<pre><code>sort names.txt</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Clean reports and organize command output.</p></div><div><span>Income connection</span><p>Data cleanup.</p></div></div>
+</article>
+<article class="command-card" data-search="uniq text intermediate remove adjacent duplicates filters repeated neighboring lines. sort names.txt | uniq summarize repeated events and data. log analysis." data-category="Text" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">016</span><h3>uniq</h3><span class="pill">Text</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sort names.txt | uniq">Copy</button></div>
+<p class="command-summary"><strong>Remove adjacent duplicates.</strong> Filters repeated neighboring lines.</p>
+<pre><code>sort names.txt | uniq</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Summarize repeated events and data.</p></div><div><span>Income connection</span><p>Log analysis.</p></div></div>
+</article>
+<article class="command-card" data-search="wc text beginner count lines, words, and bytes measures text content. wc -l access.log count records, users, or events. reporting and auditing." data-category="Text" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">017</span><h3>wc</h3><span class="pill">Text</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="wc -l access.log">Copy</button></div>
+<p class="command-summary"><strong>Count lines, words, and bytes.</strong> Measures text content.</p>
+<pre><code>wc -l access.log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Count records, users, or events.</p></div><div><span>Income connection</span><p>Reporting and auditing.</p></div></div>
+</article>
+<article class="command-card" data-search="cut text intermediate extract columns selects parts of each line. cut -d: -f1 /etc/passwd extract fields from structured text. automation and reporting." data-category="Text" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">018</span><h3>cut</h3><span class="pill">Text</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="cut -d: -f1 /etc/passwd">Copy</button></div>
+<p class="command-summary"><strong>Extract columns.</strong> Selects parts of each line.</p>
+<pre><code>cut -d: -f1 /etc/passwd</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Extract fields from structured text.</p></div><div><span>Income connection</span><p>Automation and reporting.</p></div></div>
+</article>
+<article class="command-card" data-search="tr text intermediate translate characters replaces or removes characters. tr '[:lower:]' '[:upper:]' < names.txt normalize text and automate cleanup. data processing." data-category="Text" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">019</span><h3>tr</h3><span class="pill">Text</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="tr '[:lower:]' '[:upper:]' < names.txt">Copy</button></div>
+<p class="command-summary"><strong>Translate characters.</strong> Replaces or removes characters.</p>
+<pre><code>tr '[:lower:]' '[:upper:]' &lt; names.txt</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Normalize text and automate cleanup.</p></div><div><span>Income connection</span><p>Data processing.</p></div></div>
+</article>
+<article class="command-card" data-search="sed text advanced stream editor searches and transforms text. sed 's/http:/https:/g' file.txt apply repeatable edits across files. automation consulting." data-category="Text" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">020</span><h3>sed</h3><span class="pill">Text</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sed 's/http:/https:/g' file.txt">Copy</button></div>
+<p class="command-summary"><strong>Stream editor.</strong> Searches and transforms text.</p>
+<pre><code>sed 's/http:/https:/g' file.txt</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Apply repeatable edits across files.</p></div><div><span>Income connection</span><p>Automation consulting.</p></div></div>
+</article>
+<article class="command-card" data-search="awk text advanced pattern and column processor processes structured text and performs calculations. awk '{print $1}' access.log build reports from logs and command output. operations reporting." data-category="Text" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">021</span><h3>awk</h3><span class="pill">Text</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="awk '{print $1}' access.log">Copy</button></div>
+<p class="command-summary"><strong>Pattern and column processor.</strong> Processes structured text and performs calculations.</p>
+<pre><code>awk '{print $1}' access.log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Build reports from logs and command output.</p></div><div><span>Income connection</span><p>Operations reporting.</p></div></div>
+</article>
+<article class="command-card" data-search="find search intermediate find files and folders searches by name, size, date, type, and more. find ~/documents -type f -name '*.pdf' locate customer files and identify old or large data. data recovery and cleanup." data-category="Search" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">022</span><h3>find</h3><span class="pill">Search</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="find ~/Documents -type f -name '*.pdf'">Copy</button></div>
+<p class="command-summary"><strong>Find files and folders.</strong> Searches by name, size, date, type, and more.</p>
+<pre><code>find ~/Documents -type f -name '*.pdf'</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Locate customer files and identify old or large data.</p></div><div><span>Income connection</span><p>Data recovery and cleanup.</p></div></div>
+</article>
+<article class="command-card" data-search="locate search beginner search an indexed filename database finds paths quickly after its database is updated. locate nginx.conf quickly find configuration files. server troubleshooting." data-category="Search" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">023</span><h3>locate</h3><span class="pill">Search</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="locate nginx.conf">Copy</button></div>
+<p class="command-summary"><strong>Search an indexed filename database.</strong> Finds paths quickly after its database is updated.</p>
+<pre><code>locate nginx.conf</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Quickly find configuration files.</p></div><div><span>Income connection</span><p>Server troubleshooting.</p></div></div>
+</article>
+<article class="command-card" data-search="which search beginner locate an executable shows which command will run. which python3 troubleshoot path and duplicate versions. developer support." data-category="Search" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">024</span><h3>which</h3><span class="pill">Search</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="which python3">Copy</button></div>
+<p class="command-summary"><strong>Locate an executable.</strong> Shows which command will run.</p>
+<pre><code>which python3</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Troubleshoot PATH and duplicate versions.</p></div><div><span>Income connection</span><p>Developer support.</p></div></div>
+</article>
+<article class="command-card" data-search="whereis search beginner locate program files finds binaries, manuals, and source paths. whereis nginx find installations and related files. server troubleshooting." data-category="Search" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">025</span><h3>whereis</h3><span class="pill">Search</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="whereis nginx">Copy</button></div>
+<p class="command-summary"><strong>Locate program files.</strong> Finds binaries, manuals, and source paths.</p>
+<pre><code>whereis nginx</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Find installations and related files.</p></div><div><span>Income connection</span><p>Server troubleshooting.</p></div></div>
+</article>
+<article class="command-card" data-search="chmod permissions intermediate change permissions controls read, write, and execute access. chmod +x deploy.sh make scripts executable and secure files. server setup and hardening." data-category="Permissions" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">026</span><h3>chmod</h3><span class="pill">Permissions</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="chmod +x deploy.sh">Copy</button></div>
+<p class="command-summary"><strong>Change permissions.</strong> Controls read, write, and execute access.</p>
+<pre><code>chmod +x deploy.sh</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Make scripts executable and secure files.</p></div><div><span>Income connection</span><p>Server setup and hardening.</p></div></div>
+</article>
+<article class="command-card" data-search="chown permissions intermediate change ownership assigns files to a user or group. sudo chown -r www-data:www-data /var/www/site fix website and service permission problems. web server repair." data-category="Permissions" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">027</span><h3>chown</h3><span class="pill">Permissions</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo chown -R www-data:www-data /var/www/site">Copy</button></div>
+<p class="command-summary"><strong>Change ownership.</strong> Assigns files to a user or group.</p>
+<pre><code>sudo chown -R www-data:www-data /var/www/site</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Fix website and service permission problems.</p></div><div><span>Income connection</span><p>Web server repair.</p></div></div>
+</article>
+<article class="command-card" data-search="chgrp permissions intermediate change group ownership assigns a file to a different group. sudo chgrp developers app.log support team-based access. business system administration." data-category="Permissions" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">028</span><h3>chgrp</h3><span class="pill">Permissions</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo chgrp developers app.log">Copy</button></div>
+<p class="command-summary"><strong>Change group ownership.</strong> Assigns a file to a different group.</p>
+<pre><code>sudo chgrp developers app.log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Support team-based access.</p></div><div><span>Income connection</span><p>Business system administration.</p></div></div>
+</article>
+<article class="command-card" data-search="umask permissions advanced set default permissions controls permissions assigned to newly created files. umask 027 protect new files by default. security hardening." data-category="Permissions" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">029</span><h3>umask</h3><span class="pill">Permissions</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="umask 027">Copy</button></div>
+<p class="command-summary"><strong>Set default permissions.</strong> Controls permissions assigned to newly created files.</p>
+<pre><code>umask 027</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Protect new files by default.</p></div><div><span>Income connection</span><p>Security hardening.</p></div></div>
+</article>
+<article class="command-card" data-search="sudo administration beginner run as administrator executes an authorized command with elevated privileges. sudo systemctl restart nginx install software and manage services safely. linux administration." data-category="Administration" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">030</span><h3>sudo</h3><span class="pill">Administration</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sudo systemctl restart nginx">Copy</button></div>
+<p class="command-summary"><strong>Run as administrator.</strong> Executes an authorized command with elevated privileges.</p>
+<pre><code>sudo systemctl restart nginx</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Install software and manage services safely.</p></div><div><span>Income connection</span><p>Linux administration.</p></div></div>
+</article>
+<article class="command-card" data-search="su administration intermediate switch users starts a shell as another user. su - username test access and administer accounts. account administration." data-category="Administration" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">031</span><h3>su</h3><span class="pill">Administration</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="su - username">Copy</button></div>
+<p class="command-summary"><strong>Switch users.</strong> Starts a shell as another user.</p>
+<pre><code>su - username</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Test access and administer accounts.</p></div><div><span>Income connection</span><p>Account administration.</p></div></div>
+</article>
+<article class="command-card" data-search="whoami administration beginner show current user prints the active account name. whoami confirm identity during local or remote work. security checks." data-category="Administration" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">032</span><h3>whoami</h3><span class="pill">Administration</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="whoami">Copy</button></div>
+<p class="command-summary"><strong>Show current user.</strong> Prints the active account name.</p>
+<pre><code>whoami</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Confirm identity during local or remote work.</p></div><div><span>Income connection</span><p>Security checks.</p></div></div>
+</article>
+<article class="command-card" data-search="id administration beginner show identity and groups displays user and group ids. id troubleshoot access and permissions. account administration." data-category="Administration" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">033</span><h3>id</h3><span class="pill">Administration</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="id">Copy</button></div>
+<p class="command-summary"><strong>Show identity and groups.</strong> Displays user and group IDs.</p>
+<pre><code>id</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Troubleshoot access and permissions.</p></div><div><span>Income connection</span><p>Account administration.</p></div></div>
+</article>
+<article class="command-card" data-search="users administration beginner show logged-in users lists users currently signed in. users check shared systems. server monitoring." data-category="Administration" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">034</span><h3>users</h3><span class="pill">Administration</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="users">Copy</button></div>
+<p class="command-summary"><strong>Show logged-in users.</strong> Lists users currently signed in.</p>
+<pre><code>users</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Check shared systems.</p></div><div><span>Income connection</span><p>Server monitoring.</p></div></div>
+</article>
+<article class="command-card" data-search="who administration beginner show login sessions displays users, terminals, and login times. who review active sessions. server support." data-category="Administration" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">035</span><h3>who</h3><span class="pill">Administration</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="who">Copy</button></div>
+<p class="command-summary"><strong>Show login sessions.</strong> Displays users, terminals, and login times.</p>
+<pre><code>who</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Review active sessions.</p></div><div><span>Income connection</span><p>Server support.</p></div></div>
+</article>
+<article class="command-card" data-search="w administration intermediate show users and activity displays sessions and current processes. w check who is using a server. managed services." data-category="Administration" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">036</span><h3>w</h3><span class="pill">Administration</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="w">Copy</button></div>
+<p class="command-summary"><strong>Show users and activity.</strong> Displays sessions and current processes.</p>
+<pre><code>w</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Check who is using a server.</p></div><div><span>Income connection</span><p>Managed services.</p></div></div>
+</article>
+<article class="command-card" data-search="passwd administration beginner change a password updates a user's password. passwd maintain account access. user support." data-category="Administration" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">037</span><h3>passwd</h3><span class="pill">Administration</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="passwd">Copy</button></div>
+<p class="command-summary"><strong>Change a password.</strong> Updates a user's password.</p>
+<pre><code>passwd</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Maintain account access.</p></div><div><span>Income connection</span><p>User support.</p></div></div>
+</article>
+<article class="command-card" data-search="useradd administration intermediate create a user adds a local account. sudo useradd -m technician provision staff or service accounts. business it setup." data-category="Administration" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">038</span><h3>useradd</h3><span class="pill">Administration</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo useradd -m technician">Copy</button></div>
+<p class="command-summary"><strong>Create a user.</strong> Adds a local account.</p>
+<pre><code>sudo useradd -m technician</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Provision staff or service accounts.</p></div><div><span>Income connection</span><p>Business IT setup.</p></div></div>
+</article>
+<article class="command-card" data-search="usermod administration intermediate modify a user changes groups, shell, home, and more. sudo usermod -ag sudo technician grant controlled administrative access. account administration." data-category="Administration" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">039</span><h3>usermod</h3><span class="pill">Administration</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo usermod -aG sudo technician">Copy</button></div>
+<p class="command-summary"><strong>Modify a user.</strong> Changes groups, shell, home, and more.</p>
+<pre><code>sudo usermod -aG sudo technician</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Grant controlled administrative access.</p></div><div><span>Income connection</span><p>Account administration.</p></div></div>
+</article>
+<article class="command-card" data-search="userdel administration intermediate delete a user removes an account. sudo userdel username offboard former users. business it support." data-category="Administration" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">040</span><h3>userdel</h3><span class="pill">Administration</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo userdel username">Copy</button></div>
+<p class="command-summary"><strong>Delete a user.</strong> Removes an account.</p>
+<pre><code>sudo userdel username</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Offboard former users.</p></div><div><span>Income connection</span><p>Business IT support.</p></div></div>
+</article>
+<article class="command-card" data-search="groupadd administration intermediate create a group adds a permission group. sudo groupadd webteam build role-based access. business system setup." data-category="Administration" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">041</span><h3>groupadd</h3><span class="pill">Administration</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo groupadd webteam">Copy</button></div>
+<p class="command-summary"><strong>Create a group.</strong> Adds a permission group.</p>
+<pre><code>sudo groupadd webteam</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Build role-based access.</p></div><div><span>Income connection</span><p>Business system setup.</p></div></div>
+</article>
+<article class="command-card" data-search="apt packages beginner manage debian packages installs, removes, and updates software on debian or ubuntu. sudo apt update && sudo apt upgrade maintain cloud servers and customer systems. maintenance plans." data-category="Packages" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">042</span><h3>apt</h3><span class="pill">Packages</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sudo apt update &amp;&amp; sudo apt upgrade">Copy</button></div>
+<p class="command-summary"><strong>Manage Debian packages.</strong> Installs, removes, and updates software on Debian or Ubuntu.</p>
+<pre><code>sudo apt update &amp;&amp; sudo apt upgrade</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Maintain cloud servers and customer systems.</p></div><div><span>Income connection</span><p>Maintenance plans.</p></div></div>
+</article>
+<article class="command-card" data-search="dnf packages beginner manage fedora packages installs, removes, and updates fedora software. sudo dnf upgrade --refresh maintain fedora systems. linux desktop support." data-category="Packages" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">043</span><h3>dnf</h3><span class="pill">Packages</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sudo dnf upgrade --refresh">Copy</button></div>
+<p class="command-summary"><strong>Manage Fedora packages.</strong> Installs, removes, and updates Fedora software.</p>
+<pre><code>sudo dnf upgrade --refresh</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Maintain Fedora systems.</p></div><div><span>Income connection</span><p>Linux desktop support.</p></div></div>
+</article>
+<article class="command-card" data-search="rpm packages intermediate inspect rpm packages queries and verifies rpm packages. rpm -qa | less audit installed software. linux support." data-category="Packages" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">044</span><h3>rpm</h3><span class="pill">Packages</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="rpm -qa | less">Copy</button></div>
+<p class="command-summary"><strong>Inspect RPM packages.</strong> Queries and verifies RPM packages.</p>
+<pre><code>rpm -qa | less</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Audit installed software.</p></div><div><span>Income connection</span><p>Linux support.</p></div></div>
+</article>
+<article class="command-card" data-search="flatpak packages beginner manage desktop applications installs sandboxed applications. flatpak list support modern linux desktops. desktop setup." data-category="Packages" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">045</span><h3>flatpak</h3><span class="pill">Packages</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="flatpak list">Copy</button></div>
+<p class="command-summary"><strong>Manage desktop applications.</strong> Installs sandboxed applications.</p>
+<pre><code>flatpak list</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Support modern Linux desktops.</p></div><div><span>Income connection</span><p>Desktop setup.</p></div></div>
+</article>
+<article class="command-card" data-search="snap packages beginner manage snap packages installs and maintains snap applications. snap list support ubuntu workstations. desktop support." data-category="Packages" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">046</span><h3>snap</h3><span class="pill">Packages</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="snap list">Copy</button></div>
+<p class="command-summary"><strong>Manage Snap packages.</strong> Installs and maintains Snap applications.</p>
+<pre><code>snap list</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Support Ubuntu workstations.</p></div><div><span>Income connection</span><p>Desktop support.</p></div></div>
+</article>
+<article class="command-card" data-search="systemctl services intermediate manage services starts, stops, enables, and inspects services. sudo systemctl enable --now sshd configure web, ssh, database, and background services. server deployment." data-category="Services" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">047</span><h3>systemctl</h3><span class="pill">Services</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo systemctl enable --now sshd">Copy</button></div>
+<p class="command-summary"><strong>Manage services.</strong> Starts, stops, enables, and inspects services.</p>
+<pre><code>sudo systemctl enable --now sshd</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Configure web, SSH, database, and background services.</p></div><div><span>Income connection</span><p>Server deployment.</p></div></div>
+</article>
+<article class="command-card" data-search="journalctl services intermediate read system logs queries logs collected by systemd. journalctl -u nginx --since today diagnose crashes and startup failures. troubleshooting contracts." data-category="Services" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">048</span><h3>journalctl</h3><span class="pill">Services</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="journalctl -u nginx --since today">Copy</button></div>
+<p class="command-summary"><strong>Read system logs.</strong> Queries logs collected by systemd.</p>
+<pre><code>journalctl -u nginx --since today</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Diagnose crashes and startup failures.</p></div><div><span>Income connection</span><p>Troubleshooting contracts.</p></div></div>
+</article>
+<article class="command-card" data-search="service services beginner control services uses compatibility commands to manage services. sudo service nginx status support older systems and tutorials. server support." data-category="Services" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">049</span><h3>service</h3><span class="pill">Services</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sudo service nginx status">Copy</button></div>
+<p class="command-summary"><strong>Control services.</strong> Uses compatibility commands to manage services.</p>
+<pre><code>sudo service nginx status</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Support older systems and tutorials.</p></div><div><span>Income connection</span><p>Server support.</p></div></div>
+</article>
+<article class="command-card" data-search="ps processes beginner list processes shows running programs. ps aux identify high-resource or suspicious processes. performance tuning." data-category="Processes" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">050</span><h3>ps</h3><span class="pill">Processes</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="ps aux">Copy</button></div>
+<p class="command-summary"><strong>List processes.</strong> Shows running programs.</p>
+<pre><code>ps aux</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Identify high-resource or suspicious processes.</p></div><div><span>Income connection</span><p>Performance tuning.</p></div></div>
+</article>
+<article class="command-card" data-search="top processes beginner monitor activity displays live cpu, memory, and process usage. top diagnose slow computers and overloaded servers. optimization services." data-category="Processes" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">051</span><h3>top</h3><span class="pill">Processes</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="top">Copy</button></div>
+<p class="command-summary"><strong>Monitor activity.</strong> Displays live CPU, memory, and process usage.</p>
+<pre><code>top</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Diagnose slow computers and overloaded servers.</p></div><div><span>Income connection</span><p>Optimization services.</p></div></div>
+</article>
+<article class="command-card" data-search="htop processes beginner interactive process monitor provides a friendlier live process view. htop quickly diagnose performance. pc optimization." data-category="Processes" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">052</span><h3>htop</h3><span class="pill">Processes</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="htop">Copy</button></div>
+<p class="command-summary"><strong>Interactive process monitor.</strong> Provides a friendlier live process view.</p>
+<pre><code>htop</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Quickly diagnose performance.</p></div><div><span>Income connection</span><p>PC optimization.</p></div></div>
+</article>
+<article class="command-card" data-search="pgrep processes intermediate find process ids searches processes by name. pgrep nginx locate a process for automation or support. service troubleshooting." data-category="Processes" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">053</span><h3>pgrep</h3><span class="pill">Processes</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="pgrep nginx">Copy</button></div>
+<p class="command-summary"><strong>Find process IDs.</strong> Searches processes by name.</p>
+<pre><code>pgrep nginx</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Locate a process for automation or support.</p></div><div><span>Income connection</span><p>Service troubleshooting.</p></div></div>
+</article>
+<article class="command-card" data-search="pkill processes intermediate stop processes by name sends a signal to matching processes. pkill firefox stop frozen applications. remote support." data-category="Processes" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">054</span><h3>pkill</h3><span class="pill">Processes</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="pkill firefox">Copy</button></div>
+<p class="command-summary"><strong>Stop processes by name.</strong> Sends a signal to matching processes.</p>
+<pre><code>pkill firefox</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Stop frozen applications.</p></div><div><span>Income connection</span><p>Remote support.</p></div></div>
+</article>
+<article class="command-card" data-search="kill processes intermediate signal a process stops or controls a process by id. kill 1234 stop misbehaving applications. remote support." data-category="Processes" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">055</span><h3>kill</h3><span class="pill">Processes</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="kill 1234">Copy</button></div>
+<p class="command-summary"><strong>Signal a process.</strong> Stops or controls a process by ID.</p>
+<pre><code>kill 1234</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Stop misbehaving applications.</p></div><div><span>Income connection</span><p>Remote support.</p></div></div>
+</article>
+<article class="command-card" data-search="killall processes intermediate signal processes by exact name stops all matching processes. killall appname recover from application freezes. desktop support." data-category="Processes" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">056</span><h3>killall</h3><span class="pill">Processes</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="killall appname">Copy</button></div>
+<p class="command-summary"><strong>Signal processes by exact name.</strong> Stops all matching processes.</p>
+<pre><code>killall appname</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Recover from application freezes.</p></div><div><span>Income connection</span><p>Desktop support.</p></div></div>
+</article>
+<article class="command-card" data-search="nice processes advanced set process priority starts a process with adjusted scheduling priority. nice -n 10 long-task reduce impact of background work. performance management." data-category="Processes" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">057</span><h3>nice</h3><span class="pill">Processes</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="nice -n 10 long-task">Copy</button></div>
+<p class="command-summary"><strong>Set process priority.</strong> Starts a process with adjusted scheduling priority.</p>
+<pre><code>nice -n 10 long-task</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Reduce impact of background work.</p></div><div><span>Income connection</span><p>Performance management.</p></div></div>
+</article>
+<article class="command-card" data-search="renice processes advanced change process priority adjusts priority of a running process. sudo renice 5 -p 1234 control server workload. managed infrastructure." data-category="Processes" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">058</span><h3>renice</h3><span class="pill">Processes</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo renice 5 -p 1234">Copy</button></div>
+<p class="command-summary"><strong>Change process priority.</strong> Adjusts priority of a running process.</p>
+<pre><code>sudo renice 5 -p 1234</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Control server workload.</p></div><div><span>Income connection</span><p>Managed infrastructure.</p></div></div>
+</article>
+<article class="command-card" data-search="df storage beginner show filesystem usage reports free and used disk space. df -h find full drives before outages. storage maintenance." data-category="Storage" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">059</span><h3>df</h3><span class="pill">Storage</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="df -h">Copy</button></div>
+<p class="command-summary"><strong>Show filesystem usage.</strong> Reports free and used disk space.</p>
+<pre><code>df -h</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Find full drives before outages.</p></div><div><span>Income connection</span><p>Storage maintenance.</p></div></div>
+</article>
+<article class="command-card" data-search="du storage beginner measure file usage calculates space used by files and folders. du -sh * | sort -h find large folders consuming storage. disk cleanup." data-category="Storage" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">060</span><h3>du</h3><span class="pill">Storage</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="du -sh * | sort -h">Copy</button></div>
+<p class="command-summary"><strong>Measure file usage.</strong> Calculates space used by files and folders.</p>
+<pre><code>du -sh * | sort -h</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Find large folders consuming storage.</p></div><div><span>Income connection</span><p>Disk cleanup.</p></div></div>
+</article>
+<article class="command-card" data-search="lsblk storage beginner list storage devices shows disks, partitions, filesystems, and mounts. lsblk -f identify drives before formatting or recovery. drive upgrades and data recovery." data-category="Storage" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">061</span><h3>lsblk</h3><span class="pill">Storage</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="lsblk -f">Copy</button></div>
+<p class="command-summary"><strong>List storage devices.</strong> Shows disks, partitions, filesystems, and mounts.</p>
+<pre><code>lsblk -f</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Identify drives before formatting or recovery.</p></div><div><span>Income connection</span><p>Drive upgrades and data recovery.</p></div></div>
+</article>
+<article class="command-card" data-search="blkid storage intermediate identify filesystems shows filesystem types and uuids. sudo blkid configure mounts and identify partitions. server storage setup." data-category="Storage" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">062</span><h3>blkid</h3><span class="pill">Storage</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo blkid">Copy</button></div>
+<p class="command-summary"><strong>Identify filesystems.</strong> Shows filesystem types and UUIDs.</p>
+<pre><code>sudo blkid</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Configure mounts and identify partitions.</p></div><div><span>Income connection</span><p>Server storage setup.</p></div></div>
+</article>
+<article class="command-card" data-search="mount storage intermediate attach a filesystem makes a drive accessible at a directory. sudo mount /dev/sdb1 /mnt/recovery access backups and damaged installations. data recovery." data-category="Storage" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">063</span><h3>mount</h3><span class="pill">Storage</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo mount /dev/sdb1 /mnt/recovery">Copy</button></div>
+<p class="command-summary"><strong>Attach a filesystem.</strong> Makes a drive accessible at a directory.</p>
+<pre><code>sudo mount /dev/sdb1 /mnt/recovery</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Access backups and damaged installations.</p></div><div><span>Income connection</span><p>Data recovery.</p></div></div>
+</article>
+<article class="command-card" data-search="umount storage intermediate detach a filesystem safely disconnects a mounted filesystem. sudo umount /mnt/recovery prevent corruption before unplugging storage. drive service." data-category="Storage" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">064</span><h3>umount</h3><span class="pill">Storage</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo umount /mnt/recovery">Copy</button></div>
+<p class="command-summary"><strong>Detach a filesystem.</strong> Safely disconnects a mounted filesystem.</p>
+<pre><code>sudo umount /mnt/recovery</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Prevent corruption before unplugging storage.</p></div><div><span>Income connection</span><p>Drive service.</p></div></div>
+</article>
+<article class="command-card" data-search="fdisk storage advanced manage partitions views and edits partition tables. sudo fdisk -l inspect storage before repair or installation. os installation." data-category="Storage" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">065</span><h3>fdisk</h3><span class="pill">Storage</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo fdisk -l">Copy</button></div>
+<p class="command-summary"><strong>Manage partitions.</strong> Views and edits partition tables.</p>
+<pre><code>sudo fdisk -l</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inspect storage before repair or installation.</p></div><div><span>Income connection</span><p>OS installation.</p></div></div>
+</article>
+<article class="command-card" data-search="parted storage advanced manage modern partitions creates and changes partition layouts. sudo parted -l work with large disks and gpt layouts. server storage work." data-category="Storage" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">066</span><h3>parted</h3><span class="pill">Storage</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo parted -l">Copy</button></div>
+<p class="command-summary"><strong>Manage modern partitions.</strong> Creates and changes partition layouts.</p>
+<pre><code>sudo parted -l</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Work with large disks and GPT layouts.</p></div><div><span>Income connection</span><p>Server storage work.</p></div></div>
+</article>
+<article class="command-card" data-search="fsck storage advanced check and repair filesystems scans supported filesystems for structural errors. sudo fsck /dev/sdb1 repair unmounted filesystems after corruption. recovery services." data-category="Storage" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">067</span><h3>fsck</h3><span class="pill">Storage</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo fsck /dev/sdb1">Copy</button></div>
+<p class="command-summary"><strong>Check and repair filesystems.</strong> Scans supported filesystems for structural errors.</p>
+<pre><code>sudo fsck /dev/sdb1</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Repair unmounted filesystems after corruption.</p></div><div><span>Income connection</span><p>Recovery services.</p></div></div>
+</article>
+<article class="command-card" data-search="mkfs storage advanced create a filesystem formats a partition with a new filesystem. sudo mkfs.ext4 /dev/sdx1 prepare new storage. verify the target first. drive setup." data-category="Storage" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">068</span><h3>mkfs</h3><span class="pill">Storage</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo mkfs.ext4 /dev/sdX1">Copy</button></div>
+<p class="command-summary"><strong>Create a filesystem.</strong> Formats a partition with a new filesystem.</p>
+<pre><code>sudo mkfs.ext4 /dev/sdX1</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Prepare new storage. Verify the target first.</p></div><div><span>Income connection</span><p>Drive setup.</p></div></div>
+</article>
+<article class="command-card" data-search="dd storage advanced copy raw data copies data block by block. sudo dd if=image.iso of=/dev/sdx bs=4m status=progress conv=fsync create boot media or image drives. wrong targets destroy data. boot media creation." data-category="Storage" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">069</span><h3>dd</h3><span class="pill">Storage</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo dd if=image.iso of=/dev/sdX bs=4M status=progress conv=fsync">Copy</button></div>
+<p class="command-summary"><strong>Copy raw data.</strong> Copies data block by block.</p>
+<pre><code>sudo dd if=image.iso of=/dev/sdX bs=4M status=progress conv=fsync</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Create boot media or image drives. Wrong targets destroy data.</p></div><div><span>Income connection</span><p>Boot media creation.</p></div></div>
+</article>
+<article class="command-card" data-search="sync storage beginner flush cached writes forces pending filesystem writes to storage. sync reduce risk before removing media. drive service." data-category="Storage" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">070</span><h3>sync</h3><span class="pill">Storage</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sync">Copy</button></div>
+<p class="command-summary"><strong>Flush cached writes.</strong> Forces pending filesystem writes to storage.</p>
+<pre><code>sync</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Reduce risk before removing media.</p></div><div><span>Income connection</span><p>Drive service.</p></div></div>
+</article>
+<article class="command-card" data-search="ip networking intermediate inspect and configure networking displays and changes addresses, interfaces, and routes. ip addr show troubleshoot connectivity and configure servers. network setup." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">071</span><h3>ip</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="ip addr show">Copy</button></div>
+<p class="command-summary"><strong>Inspect and configure networking.</strong> Displays and changes addresses, interfaces, and routes.</p>
+<pre><code>ip addr show</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Troubleshoot connectivity and configure servers.</p></div><div><span>Income connection</span><p>Network setup.</p></div></div>
+</article>
+<article class="command-card" data-search="ping networking beginner test reachability checks whether another host responds. ping -c 4 1.1.1.1 separate internet, dns, and local network problems. network diagnostics." data-category="Networking" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">072</span><h3>ping</h3><span class="pill">Networking</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="ping -c 4 1.1.1.1">Copy</button></div>
+<p class="command-summary"><strong>Test reachability.</strong> Checks whether another host responds.</p>
+<pre><code>ping -c 4 1.1.1.1</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Separate internet, DNS, and local network problems.</p></div><div><span>Income connection</span><p>Network diagnostics.</p></div></div>
+</article>
+<article class="command-card" data-search="ss networking intermediate inspect network sockets shows listening ports and active connections. sudo ss -tulpn find exposed services and port conflicts. server audits." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">073</span><h3>ss</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo ss -tulpn">Copy</button></div>
+<p class="command-summary"><strong>Inspect network sockets.</strong> Shows listening ports and active connections.</p>
+<pre><code>sudo ss -tulpn</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Find exposed services and port conflicts.</p></div><div><span>Income connection</span><p>Server audits.</p></div></div>
+</article>
+<article class="command-card" data-search="hostnamectl networking beginner show or set host information displays hostname, os, kernel, and architecture. hostnamectl inventory and rename managed systems. business it setup." data-category="Networking" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">074</span><h3>hostnamectl</h3><span class="pill">Networking</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="hostnamectl">Copy</button></div>
+<p class="command-summary"><strong>Show or set host information.</strong> Displays hostname, OS, kernel, and architecture.</p>
+<pre><code>hostnamectl</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inventory and rename managed systems.</p></div><div><span>Income connection</span><p>Business IT setup.</p></div></div>
+</article>
+<article class="command-card" data-search="dig networking intermediate query dns looks up dns records and resolver behavior. dig example.com diagnose domains and email records. website and dns support." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">075</span><h3>dig</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="dig example.com">Copy</button></div>
+<p class="command-summary"><strong>Query DNS.</strong> Looks up DNS records and resolver behavior.</p>
+<pre><code>dig example.com</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Diagnose domains and email records.</p></div><div><span>Income connection</span><p>Website and DNS support.</p></div></div>
+</article>
+<article class="command-card" data-search="nslookup networking beginner look up dns information queries names and ip addresses. nslookup example.com basic dns troubleshooting. domain support." data-category="Networking" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">076</span><h3>nslookup</h3><span class="pill">Networking</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="nslookup example.com">Copy</button></div>
+<p class="command-summary"><strong>Look up DNS information.</strong> Queries names and IP addresses.</p>
+<pre><code>nslookup example.com</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Basic DNS troubleshooting.</p></div><div><span>Income connection</span><p>Domain support.</p></div></div>
+</article>
+<article class="command-card" data-search="traceroute networking intermediate trace network paths shows routers traversed toward a destination. traceroute example.com find routing delays or failures. network diagnostics." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">077</span><h3>traceroute</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="traceroute example.com">Copy</button></div>
+<p class="command-summary"><strong>Trace network paths.</strong> Shows routers traversed toward a destination.</p>
+<pre><code>traceroute example.com</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Find routing delays or failures.</p></div><div><span>Income connection</span><p>Network diagnostics.</p></div></div>
+</article>
+<article class="command-card" data-search="curl networking intermediate transfer data from urls tests apis and downloads content. curl -i https://example.com verify sites, apis, redirects, and headers. web diagnostics." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">078</span><h3>curl</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="curl -I https://example.com">Copy</button></div>
+<p class="command-summary"><strong>Transfer data from URLs.</strong> Tests APIs and downloads content.</p>
+<pre><code>curl -I https://example.com</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Verify sites, APIs, redirects, and headers.</p></div><div><span>Income connection</span><p>Web diagnostics.</p></div></div>
+</article>
+<article class="command-card" data-search="wget networking beginner download files retrieves files from web or ftp servers. wget https://example.com/file.zip download deployment assets and backups. server setup." data-category="Networking" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">079</span><h3>wget</h3><span class="pill">Networking</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="wget https://example.com/file.zip">Copy</button></div>
+<p class="command-summary"><strong>Download files.</strong> Retrieves files from web or FTP servers.</p>
+<pre><code>wget https://example.com/file.zip</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Download deployment assets and backups.</p></div><div><span>Income connection</span><p>Server setup.</p></div></div>
+</article>
+<article class="command-card" data-search="ssh networking intermediate secure remote shell connects to another computer securely. ssh user@server-ip administer cloud servers remotely. remote administration." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">080</span><h3>ssh</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="ssh user@server-ip">Copy</button></div>
+<p class="command-summary"><strong>Secure remote shell.</strong> Connects to another computer securely.</p>
+<pre><code>ssh user@server-ip</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Administer cloud servers remotely.</p></div><div><span>Income connection</span><p>Remote administration.</p></div></div>
+</article>
+<article class="command-card" data-search="scp networking intermediate securely copy files transfers files through ssh. scp backup.tar.gz user@server:/srv/backups/ move websites and backups securely. migration services." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">081</span><h3>scp</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="scp backup.tar.gz user@server:/srv/backups/">Copy</button></div>
+<p class="command-summary"><strong>Securely copy files.</strong> Transfers files through SSH.</p>
+<pre><code>scp backup.tar.gz user@server:/srv/backups/</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Move websites and backups securely.</p></div><div><span>Income connection</span><p>Migration services.</p></div></div>
+</article>
+<article class="command-card" data-search="sftp networking intermediate secure file transfer provides an interactive encrypted file session. sftp user@server-ip transfer customer files securely. managed hosting." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">082</span><h3>sftp</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sftp user@server-ip">Copy</button></div>
+<p class="command-summary"><strong>Secure file transfer.</strong> Provides an interactive encrypted file session.</p>
+<pre><code>sftp user@server-ip</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Transfer customer files securely.</p></div><div><span>Income connection</span><p>Managed hosting.</p></div></div>
+</article>
+<article class="command-card" data-search="rsync networking advanced synchronize files efficiently copies changed files locally or remotely. rsync -av --delete site/ server:/var/www/site/ automate backups and deployments. backup subscriptions." data-category="Networking" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">083</span><h3>rsync</h3><span class="pill">Networking</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="rsync -av --delete site/ server:/var/www/site/">Copy</button></div>
+<p class="command-summary"><strong>Synchronize files.</strong> Efficiently copies changed files locally or remotely.</p>
+<pre><code>rsync -av --delete site/ server:/var/www/site/</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Automate backups and deployments.</p></div><div><span>Income connection</span><p>Backup subscriptions.</p></div></div>
+</article>
+<article class="command-card" data-search="nmcli networking intermediate control networkmanager configures connections from the terminal. nmcli device status repair wi-fi and network profiles. linux desktop support." data-category="Networking" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">084</span><h3>nmcli</h3><span class="pill">Networking</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="nmcli device status">Copy</button></div>
+<p class="command-summary"><strong>Control NetworkManager.</strong> Configures connections from the terminal.</p>
+<pre><code>nmcli device status</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Repair Wi-Fi and network profiles.</p></div><div><span>Income connection</span><p>Linux desktop support.</p></div></div>
+</article>
+<article class="command-card" data-search="ufw security intermediate manage a simple firewall controls inbound and outbound access. sudo ufw allow openssh protect new cloud servers. server security." data-category="Security" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">085</span><h3>ufw</h3><span class="pill">Security</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo ufw allow OpenSSH">Copy</button></div>
+<p class="command-summary"><strong>Manage a simple firewall.</strong> Controls inbound and outbound access.</p>
+<pre><code>sudo ufw allow OpenSSH</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Protect new cloud servers.</p></div><div><span>Income connection</span><p>Server security.</p></div></div>
+</article>
+<article class="command-card" data-search="firewall-cmd security intermediate manage firewalld controls zones, services, and ports. sudo firewall-cmd --list-all harden fedora and enterprise linux systems. server security." data-category="Security" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">086</span><h3>firewall-cmd</h3><span class="pill">Security</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sudo firewall-cmd --list-all">Copy</button></div>
+<p class="command-summary"><strong>Manage firewalld.</strong> Controls zones, services, and ports.</p>
+<pre><code>sudo firewall-cmd --list-all</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Harden Fedora and enterprise Linux systems.</p></div><div><span>Income connection</span><p>Server security.</p></div></div>
+</article>
+<article class="command-card" data-search="nmap security advanced scan authorized networks discovers hosts, services, and open ports with permission. nmap -sv 192.168.1.0/24 inventory your own network and validate exposure. authorized security audits." data-category="Security" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">087</span><h3>nmap</h3><span class="pill">Security</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="nmap -sV 192.168.1.0/24">Copy</button></div>
+<p class="command-summary"><strong>Scan authorized networks.</strong> Discovers hosts, services, and open ports with permission.</p>
+<pre><code>nmap -sV 192.168.1.0/24</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inventory your own network and validate exposure.</p></div><div><span>Income connection</span><p>Authorized security audits.</p></div></div>
+</article>
+<article class="command-card" data-search="openssl security advanced cryptography toolkit creates keys, hashes, certificates, and secure random data. openssl rand -hex 32 generate secrets and inspect tls certificates. security hardening." data-category="Security" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">088</span><h3>openssl</h3><span class="pill">Security</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="openssl rand -hex 32">Copy</button></div>
+<p class="command-summary"><strong>Cryptography toolkit.</strong> Creates keys, hashes, certificates, and secure random data.</p>
+<pre><code>openssl rand -hex 32</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Generate secrets and inspect TLS certificates.</p></div><div><span>Income connection</span><p>Security hardening.</p></div></div>
+</article>
+<article class="command-card" data-search="sha256sum security beginner calculate a checksum creates or verifies a sha-256 file hash. sha256sum download.iso verify downloads and evidence integrity. secure deployment." data-category="Security" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">089</span><h3>sha256sum</h3><span class="pill">Security</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sha256sum download.iso">Copy</button></div>
+<p class="command-summary"><strong>Calculate a checksum.</strong> Creates or verifies a SHA-256 file hash.</p>
+<pre><code>sha256sum download.iso</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Verify downloads and evidence integrity.</p></div><div><span>Income connection</span><p>Secure deployment.</p></div></div>
+</article>
+<article class="command-card" data-search="tar archives intermediate archive files combines files and optionally compresses them. tar -czf website-backup.tar.gz website/ package websites and customer data. migration and recovery." data-category="Archives" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">090</span><h3>tar</h3><span class="pill">Archives</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="tar -czf website-backup.tar.gz website/">Copy</button></div>
+<p class="command-summary"><strong>Archive files.</strong> Combines files and optionally compresses them.</p>
+<pre><code>tar -czf website-backup.tar.gz website/</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Package websites and customer data.</p></div><div><span>Income connection</span><p>Migration and recovery.</p></div></div>
+</article>
+<article class="command-card" data-search="gzip archives beginner compress files compresses a single file. gzip large.log reduce storage and transfer size. log management." data-category="Archives" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">091</span><h3>gzip</h3><span class="pill">Archives</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="gzip large.log">Copy</button></div>
+<p class="command-summary"><strong>Compress files.</strong> Compresses a single file.</p>
+<pre><code>gzip large.log</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Reduce storage and transfer size.</p></div><div><span>Income connection</span><p>Log management.</p></div></div>
+</article>
+<article class="command-card" data-search="gunzip archives beginner decompress gzip files restores files compressed with gzip. gunzip large.log.gz open archived logs and backups. troubleshooting." data-category="Archives" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">092</span><h3>gunzip</h3><span class="pill">Archives</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="gunzip large.log.gz">Copy</button></div>
+<p class="command-summary"><strong>Decompress gzip files.</strong> Restores files compressed with gzip.</p>
+<pre><code>gunzip large.log.gz</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Open archived logs and backups.</p></div><div><span>Income connection</span><p>Troubleshooting.</p></div></div>
+</article>
+<article class="command-card" data-search="zip archives beginner create zip archives compresses files into a widely supported format. zip -r project.zip project/ deliver client projects and digital products. digital products." data-category="Archives" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">093</span><h3>zip</h3><span class="pill">Archives</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="zip -r project.zip project/">Copy</button></div>
+<p class="command-summary"><strong>Create ZIP archives.</strong> Compresses files into a widely supported format.</p>
+<pre><code>zip -r project.zip project/</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Deliver client projects and digital products.</p></div><div><span>Income connection</span><p>Digital products.</p></div></div>
+</article>
+<article class="command-card" data-search="unzip archives beginner extract zip archives unpacks zip files. unzip project.zip -d project install templates and restore files. website setup." data-category="Archives" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">094</span><h3>unzip</h3><span class="pill">Archives</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="unzip project.zip -d project">Copy</button></div>
+<p class="command-summary"><strong>Extract ZIP archives.</strong> Unpacks ZIP files.</p>
+<pre><code>unzip project.zip -d project</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Install templates and restore files.</p></div><div><span>Income connection</span><p>Website setup.</p></div></div>
+</article>
+<article class="command-card" data-search="nano editors beginner edit text in the terminal simple terminal-based text editor. sudo nano /etc/hosts edit configuration during support sessions. linux support." data-category="Editors" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">095</span><h3>nano</h3><span class="pill">Editors</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sudo nano /etc/hosts">Copy</button></div>
+<p class="command-summary"><strong>Edit text in the terminal.</strong> Simple terminal-based text editor.</p>
+<pre><code>sudo nano /etc/hosts</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Edit configuration during support sessions.</p></div><div><span>Income connection</span><p>Linux support.</p></div></div>
+</article>
+<article class="command-card" data-search="vim editors advanced advanced terminal editor powerful modal editor available on most servers. vim nginx.conf edit production configuration efficiently. server administration." data-category="Editors" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">096</span><h3>vim</h3><span class="pill">Editors</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="vim nginx.conf">Copy</button></div>
+<p class="command-summary"><strong>Advanced terminal editor.</strong> Powerful modal editor available on most servers.</p>
+<pre><code>vim nginx.conf</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Edit production configuration efficiently.</p></div><div><span>Income connection</span><p>Server administration.</p></div></div>
+</article>
+<article class="command-card" data-search="echo shell beginner print text or variables outputs text and can write simple content. echo $path inspect variables and generate small files. automation." data-category="Shell" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">097</span><h3>echo</h3><span class="pill">Shell</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="echo $PATH">Copy</button></div>
+<p class="command-summary"><strong>Print text or variables.</strong> Outputs text and can write simple content.</p>
+<pre><code>echo $PATH</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inspect variables and generate small files.</p></div><div><span>Income connection</span><p>Automation.</p></div></div>
+</article>
+<article class="command-card" data-search="printf shell intermediate format output prints controlled, predictable formatted text. printf '%s\n' backup complete build clean scripts and reports. automation." data-category="Shell" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">098</span><h3>printf</h3><span class="pill">Shell</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="printf '%s\n' &quot;Backup complete&quot;">Copy</button></div>
+<p class="command-summary"><strong>Format output.</strong> Prints controlled, predictable formatted text.</p>
+<pre><code>printf '%s\n' "Backup complete"</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Build clean scripts and reports.</p></div><div><span>Income connection</span><p>Automation.</p></div></div>
+</article>
+<article class="command-card" data-search="env shell beginner show environment variables displays variables available to programs. env | sort debug runtime settings and paths. deployment troubleshooting." data-category="Shell" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">099</span><h3>env</h3><span class="pill">Shell</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="env | sort">Copy</button></div>
+<p class="command-summary"><strong>Show environment variables.</strong> Displays variables available to programs.</p>
+<pre><code>env | sort</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Debug runtime settings and paths.</p></div><div><span>Income connection</span><p>Deployment troubleshooting.</p></div></div>
+</article>
+<article class="command-card" data-search="export shell intermediate set an environment variable makes a variable available to child processes. export node_env=production configure applications and pipelines. devops services." data-category="Shell" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">100</span><h3>export</h3><span class="pill">Shell</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="export NODE_ENV=production">Copy</button></div>
+<p class="command-summary"><strong>Set an environment variable.</strong> Makes a variable available to child processes.</p>
+<pre><code>export NODE_ENV=production</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Configure applications and pipelines.</p></div><div><span>Income connection</span><p>DevOps services.</p></div></div>
+</article>
+<article class="command-card" data-search="history shell beginner show command history lists previously entered commands. history | grep docker recover procedures and audit your work. support documentation." data-category="Shell" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">101</span><h3>history</h3><span class="pill">Shell</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="history | grep docker">Copy</button></div>
+<p class="command-summary"><strong>Show command history.</strong> Lists previously entered commands.</p>
+<pre><code>history | grep docker</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Recover procedures and audit your work.</p></div><div><span>Income connection</span><p>Support documentation.</p></div></div>
+</article>
+<article class="command-card" data-search="alias shell intermediate create command shortcuts defines shorter names for commands. alias ll='ls -lah' standardize efficient workflows. productivity setup." data-category="Shell" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">102</span><h3>alias</h3><span class="pill">Shell</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="alias ll='ls -lah'">Copy</button></div>
+<p class="command-summary"><strong>Create command shortcuts.</strong> Defines shorter names for commands.</p>
+<pre><code>alias ll='ls -lah'</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Standardize efficient workflows.</p></div><div><span>Income connection</span><p>Productivity setup.</p></div></div>
+</article>
+<article class="command-card" data-search="source shell intermediate reload shell configuration executes a file in the current shell. source ~/.bashrc apply environment changes immediately. developer workstation setup." data-category="Shell" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">103</span><h3>source</h3><span class="pill">Shell</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="source ~/.bashrc">Copy</button></div>
+<p class="command-summary"><strong>Reload shell configuration.</strong> Executes a file in the current shell.</p>
+<pre><code>source ~/.bashrc</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Apply environment changes immediately.</p></div><div><span>Income connection</span><p>Developer workstation setup.</p></div></div>
+</article>
+<article class="command-card" data-search="date shell beginner display or format time prints time and formats timestamps. date '+%y-%m-%d %h:%m:%s' timestamp backups, logs, and reports. automation." data-category="Shell" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">104</span><h3>date</h3><span class="pill">Shell</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="date '+%Y-%m-%d %H:%M:%S'">Copy</button></div>
+<p class="command-summary"><strong>Display or format time.</strong> Prints time and formats timestamps.</p>
+<pre><code>date '+%Y-%m-%d %H:%M:%S'</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Timestamp backups, logs, and reports.</p></div><div><span>Income connection</span><p>Automation.</p></div></div>
+</article>
+<article class="command-card" data-search="sleep shell beginner pause execution waits for a specified duration. sleep 5 add delays to scripts and tests. automation." data-category="Shell" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">105</span><h3>sleep</h3><span class="pill">Shell</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="sleep 5">Copy</button></div>
+<p class="command-summary"><strong>Pause execution.</strong> Waits for a specified duration.</p>
+<pre><code>sleep 5</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Add delays to scripts and tests.</p></div><div><span>Income connection</span><p>Automation.</p></div></div>
+</article>
+<article class="command-card" data-search="watch shell intermediate repeat a command runs a command periodically and refreshes output. watch -n 2 df -h monitor changing system state. operations monitoring." data-category="Shell" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">106</span><h3>watch</h3><span class="pill">Shell</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="watch -n 2 df -h">Copy</button></div>
+<p class="command-summary"><strong>Repeat a command.</strong> Runs a command periodically and refreshes output.</p>
+<pre><code>watch -n 2 df -h</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Monitor changing system state.</p></div><div><span>Income connection</span><p>Operations monitoring.</p></div></div>
+</article>
+<article class="command-card" data-search="xargs shell advanced build commands from input passes piped items as command arguments. find . -name '*.tmp' -print0 | xargs -0 rm -i automate batch operations carefully. system automation." data-category="Shell" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">107</span><h3>xargs</h3><span class="pill">Shell</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="find . -name '*.tmp' -print0 | xargs -0 rm -i">Copy</button></div>
+<p class="command-summary"><strong>Build commands from input.</strong> Passes piped items as command arguments.</p>
+<pre><code>find . -name '*.tmp' -print0 | xargs -0 rm -i</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Automate batch operations carefully.</p></div><div><span>Income connection</span><p>System automation.</p></div></div>
+</article>
+<article class="command-card" data-search="tee shell intermediate write output to file and screen duplicates command output. command | tee report.txt create live support logs and reports. professional documentation." data-category="Shell" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">108</span><h3>tee</h3><span class="pill">Shell</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="command | tee report.txt">Copy</button></div>
+<p class="command-summary"><strong>Write output to file and screen.</strong> Duplicates command output.</p>
+<pre><code>command | tee report.txt</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Create live support logs and reports.</p></div><div><span>Income connection</span><p>Professional documentation.</p></div></div>
+</article>
+<article class="command-card" data-search="crontab automation intermediate schedule recurring commands runs tasks automatically at defined times. crontab -e schedule backups, reports, and maintenance. automation retainers." data-category="Automation" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">109</span><h3>crontab</h3><span class="pill">Automation</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="crontab -e">Copy</button></div>
+<p class="command-summary"><strong>Schedule recurring commands.</strong> Runs tasks automatically at defined times.</p>
+<pre><code>crontab -e</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Schedule backups, reports, and maintenance.</p></div><div><span>Income connection</span><p>Automation retainers.</p></div></div>
+</article>
+<article class="command-card" data-search="at automation intermediate schedule a one-time command runs a task later. echo 'systemctl restart app' | at 2am plan maintenance windows. managed infrastructure." data-category="Automation" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">110</span><h3>at</h3><span class="pill">Automation</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="echo 'systemctl restart app' | at 2am">Copy</button></div>
+<p class="command-summary"><strong>Schedule a one-time command.</strong> Runs a task later.</p>
+<pre><code>echo 'systemctl restart app' | at 2am</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Plan maintenance windows.</p></div><div><span>Income connection</span><p>Managed infrastructure.</p></div></div>
+</article>
+<article class="command-card" data-search="bash automation intermediate run bash scripts executes shell programs. bash deploy.sh automate repeatable technical work. automation services." data-category="Automation" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">111</span><h3>bash</h3><span class="pill">Automation</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="bash deploy.sh">Copy</button></div>
+<p class="command-summary"><strong>Run Bash scripts.</strong> Executes shell programs.</p>
+<pre><code>bash deploy.sh</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Automate repeatable technical work.</p></div><div><span>Income connection</span><p>Automation services.</p></div></div>
+</article>
+<article class="command-card" data-search="python3 automation intermediate run python executes scripts and interactive python. python3 script.py build utilities, reports, and integrations. custom development." data-category="Automation" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">112</span><h3>python3</h3><span class="pill">Automation</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="python3 script.py">Copy</button></div>
+<p class="command-summary"><strong>Run Python.</strong> Executes scripts and interactive Python.</p>
+<pre><code>python3 script.py</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Build utilities, reports, and integrations.</p></div><div><span>Income connection</span><p>Custom development.</p></div></div>
+</article>
+<article class="command-card" data-search="git development intermediate manage source versions tracks changes and works with repositories. git clone https://github.com/user/project.git deploy websites and maintain client code. web development." data-category="Development" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">113</span><h3>git</h3><span class="pill">Development</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="git clone https://github.com/user/project.git">Copy</button></div>
+<p class="command-summary"><strong>Manage source versions.</strong> Tracks changes and works with repositories.</p>
+<pre><code>git clone https://github.com/user/project.git</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Deploy websites and maintain client code.</p></div><div><span>Income connection</span><p>Web development.</p></div></div>
+</article>
+<article class="command-card" data-search="make development advanced run build instructions executes rules from a makefile. make install build software and automate workflows. developer support." data-category="Development" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">114</span><h3>make</h3><span class="pill">Development</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="make install">Copy</button></div>
+<p class="command-summary"><strong>Run build instructions.</strong> Executes rules from a Makefile.</p>
+<pre><code>make install</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Build software and automate workflows.</p></div><div><span>Income connection</span><p>Developer support.</p></div></div>
+</article>
+<article class="command-card" data-search="gcc development advanced compile c programs builds c source code. gcc app.c -o app compile utilities and troubleshoot builds. software support." data-category="Development" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">115</span><h3>gcc</h3><span class="pill">Development</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="gcc app.c -o app">Copy</button></div>
+<p class="command-summary"><strong>Compile C programs.</strong> Builds C source code.</p>
+<pre><code>gcc app.c -o app</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Compile utilities and troubleshoot builds.</p></div><div><span>Income connection</span><p>Software support.</p></div></div>
+</article>
+<article class="command-card" data-search="docker containers advanced run containers builds and runs isolated applications. docker ps deploy apps, databases, and services. container deployment." data-category="Containers" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">116</span><h3>docker</h3><span class="pill">Containers</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="docker ps">Copy</button></div>
+<p class="command-summary"><strong>Run containers.</strong> Builds and runs isolated applications.</p>
+<pre><code>docker ps</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Deploy apps, databases, and services.</p></div><div><span>Income connection</span><p>Container deployment.</p></div></div>
+</article>
+<article class="command-card" data-search="docker compose containers advanced manage multi-container apps runs stacks defined in compose files. docker compose up -d launch complete web platforms. managed hosting." data-category="Containers" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">117</span><h3>docker compose</h3><span class="pill">Containers</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="docker compose up -d">Copy</button></div>
+<p class="command-summary"><strong>Manage multi-container apps.</strong> Runs stacks defined in Compose files.</p>
+<pre><code>docker compose up -d</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Launch complete web platforms.</p></div><div><span>Income connection</span><p>Managed hosting.</p></div></div>
+</article>
+<article class="command-card" data-search="python3 -m http.server web beginner start a temporary web server serves the current directory over http. python3 -m http.server 8000 preview websites or transfer files on a trusted network. web development." data-category="Web" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">118</span><h3>python3 -m http.server</h3><span class="pill">Web</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="python3 -m http.server 8000">Copy</button></div>
+<p class="command-summary"><strong>Start a temporary web server.</strong> Serves the current directory over HTTP.</p>
+<pre><code>python3 -m http.server 8000</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Preview websites or transfer files on a trusted network.</p></div><div><span>Income connection</span><p>Web development.</p></div></div>
+</article>
+<article class="command-card" data-search="nginx web advanced control the nginx web server tests configuration and manages web serving. sudo nginx -t validate web server configuration. website hosting." data-category="Web" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">119</span><h3>nginx</h3><span class="pill">Web</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo nginx -t">Copy</button></div>
+<p class="command-summary"><strong>Control the Nginx web server.</strong> Tests configuration and manages web serving.</p>
+<pre><code>sudo nginx -t</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Validate web server configuration.</p></div><div><span>Income connection</span><p>Website hosting.</p></div></div>
+</article>
+<article class="command-card" data-search="apachectl web advanced control apache tests and manages apache web servers. sudo apachectl configtest validate apache configuration. website hosting." data-category="Web" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">120</span><h3>apachectl</h3><span class="pill">Web</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo apachectl configtest">Copy</button></div>
+<p class="command-summary"><strong>Control Apache.</strong> Tests and manages Apache web servers.</p>
+<pre><code>sudo apachectl configtest</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Validate Apache configuration.</p></div><div><span>Income connection</span><p>Website hosting.</p></div></div>
+</article>
+<article class="command-card" data-search="mysql databases advanced use mysql or mariadb connects to and administers sql databases. mysql -u root -p maintain website databases. database support." data-category="Databases" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">121</span><h3>mysql</h3><span class="pill">Databases</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="mysql -u root -p">Copy</button></div>
+<p class="command-summary"><strong>Use MySQL or MariaDB.</strong> Connects to and administers SQL databases.</p>
+<pre><code>mysql -u root -p</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Maintain website databases.</p></div><div><span>Income connection</span><p>Database support.</p></div></div>
+</article>
+<article class="command-card" data-search="sqlite3 databases intermediate use sqlite databases opens and queries local database files. sqlite3 app.db inspect lightweight application data. app support." data-category="Databases" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">122</span><h3>sqlite3</h3><span class="pill">Databases</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="sqlite3 app.db">Copy</button></div>
+<p class="command-summary"><strong>Use SQLite databases.</strong> Opens and queries local database files.</p>
+<pre><code>sqlite3 app.db</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Inspect lightweight application data.</p></div><div><span>Income connection</span><p>App support.</p></div></div>
+</article>
+<article class="command-card" data-search="free hardware beginner show memory usage reports ram and swap usage. free -h diagnose low-memory performance. pc optimization." data-category="Hardware" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">123</span><h3>free</h3><span class="pill">Hardware</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="free -h">Copy</button></div>
+<p class="command-summary"><strong>Show memory usage.</strong> Reports RAM and swap usage.</p>
+<pre><code>free -h</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Diagnose low-memory performance.</p></div><div><span>Income connection</span><p>PC optimization.</p></div></div>
+</article>
+<article class="command-card" data-search="lscpu hardware beginner show cpu information displays processor architecture and capabilities. lscpu create hardware reports and verify virtualization. pc assessments." data-category="Hardware" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">124</span><h3>lscpu</h3><span class="pill">Hardware</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="lscpu">Copy</button></div>
+<p class="command-summary"><strong>Show CPU information.</strong> Displays processor architecture and capabilities.</p>
+<pre><code>lscpu</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Create hardware reports and verify virtualization.</p></div><div><span>Income connection</span><p>PC assessments.</p></div></div>
+</article>
+<article class="command-card" data-search="lsusb hardware beginner list usb devices displays connected usb hardware. lsusb troubleshoot adapters, phones, drives, and peripherals. hardware diagnostics." data-category="Hardware" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">125</span><h3>lsusb</h3><span class="pill">Hardware</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="lsusb">Copy</button></div>
+<p class="command-summary"><strong>List USB devices.</strong> Displays connected USB hardware.</p>
+<pre><code>lsusb</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Troubleshoot adapters, phones, drives, and peripherals.</p></div><div><span>Income connection</span><p>Hardware diagnostics.</p></div></div>
+</article>
+<article class="command-card" data-search="lspci hardware intermediate list internal devices displays graphics, network, storage, and other pci devices. lspci -k identify hardware and drivers. linux installation support." data-category="Hardware" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">126</span><h3>lspci</h3><span class="pill">Hardware</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="lspci -k">Copy</button></div>
+<p class="command-summary"><strong>List internal devices.</strong> Displays graphics, network, storage, and other PCI devices.</p>
+<pre><code>lspci -k</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Identify hardware and drivers.</p></div><div><span>Income connection</span><p>Linux installation support.</p></div></div>
+</article>
+<article class="command-card" data-search="dmesg hardware advanced read kernel messages shows hardware detection and low-level system events. sudo dmesg --level=err,warn diagnose disks, usb devices, drivers, and boot issues. repair services." data-category="Hardware" data-difficulty="Advanced">
+<div class="command-top"><div><span class="command-number">127</span><h3>dmesg</h3><span class="pill">Hardware</span><span class="pill">Advanced</span></div>
+<button class="copy-btn" data-copy="sudo dmesg --level=err,warn">Copy</button></div>
+<p class="command-summary"><strong>Read kernel messages.</strong> Shows hardware detection and low-level system events.</p>
+<pre><code>sudo dmesg --level=err,warn</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Diagnose disks, USB devices, drivers, and boot issues.</p></div><div><span>Income connection</span><p>Repair services.</p></div></div>
+</article>
+<article class="command-card" data-search="uname hardware beginner show kernel information reports kernel and architecture details. uname -a check platform compatibility. compatibility diagnostics." data-category="Hardware" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">128</span><h3>uname</h3><span class="pill">Hardware</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="uname -a">Copy</button></div>
+<p class="command-summary"><strong>Show kernel information.</strong> Reports kernel and architecture details.</p>
+<pre><code>uname -a</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Check platform compatibility.</p></div><div><span>Income connection</span><p>Compatibility diagnostics.</p></div></div>
+</article>
+<article class="command-card" data-search="man help beginner read manuals opens official local command documentation. man rsync verify options before running unfamiliar commands. professional self-support." data-category="Help" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">129</span><h3>man</h3><span class="pill">Help</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="man rsync">Copy</button></div>
+<p class="command-summary"><strong>Read manuals.</strong> Opens official local command documentation.</p>
+<pre><code>man rsync</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Verify options before running unfamiliar commands.</p></div><div><span>Income connection</span><p>Professional self-support.</p></div></div>
+</article>
+<article class="command-card" data-search="help help beginner read bash built-in help explains shell built-ins. help cd learn without internet access. training." data-category="Help" data-difficulty="Beginner">
+<div class="command-top"><div><span class="command-number">130</span><h3>help</h3><span class="pill">Help</span><span class="pill">Beginner</span></div>
+<button class="copy-btn" data-copy="help cd">Copy</button></div>
+<p class="command-summary"><strong>Read Bash built-in help.</strong> Explains shell built-ins.</p>
+<pre><code>help cd</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Learn without internet access.</p></div><div><span>Income connection</span><p>Training.</p></div></div>
+</article>
+<article class="command-card" data-search="apropos help intermediate search manual descriptions finds commands related to a keyword. apropos network discover tools for a task. self-directed learning." data-category="Help" data-difficulty="Intermediate">
+<div class="command-top"><div><span class="command-number">131</span><h3>apropos</h3><span class="pill">Help</span><span class="pill">Intermediate</span></div>
+<button class="copy-btn" data-copy="apropos network">Copy</button></div>
+<p class="command-summary"><strong>Search manual descriptions.</strong> Finds commands related to a keyword.</p>
+<pre><code>apropos network</code></pre>
+<div class="use-grid"><div><span>Real-world use</span><p>Discover tools for a task.</p></div><div><span>Income connection</span><p>Self-directed learning.</p></div></div>
+</article></div></section>
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html">DJ <span>Tech Academy</span></a>
+      <p>Practical technology education built around real projects, professional workflows, and ethical income opportunities.</p>
+    </div>
+    <div><h4>Learn</h4><a href="linux-commands.html">Linux Commands</a><a href="courses.html">Courses</a><a href="projects.html">Projects</a></div>
+    <div><h4>Build</h4><a href="resources.html">Resources</a><a href="earn-with-tech.html">Earn With Tech</a><a href="contact.html">Contact</a></div>
+    <div><h4>Platform</h4><a href="about.html">About</a><a href="sitemap.xml">Sitemap</a><a href="rss.xml">RSS</a></div>
+  </div>
+  <div class="container footer-bottom">© <span data-year></span> DJ Tech Academy. Educational content only.</div>
+</footer>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

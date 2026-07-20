@@ -1,0 +1,17 @@
+CLOUD SERVER LAUNCH CHECKLIST
+
+[ ] Record provider, region, instance type, and public IP
+[ ] Configure SSH key access
+[ ] Create a non-root administrative user
+[ ] Apply system updates
+[ ] Confirm time zone and hostname
+[ ] Configure firewall
+[ ] Confirm listening ports
+[ ] Install required service or container runtime
+[ ] Configure domain DNS
+[ ] Enable TLS
+[ ] Review logs
+[ ] Configure backups
+[ ] Test restore procedure
+[ ] Document credentials securely
+[ ] Create maintenance schedule

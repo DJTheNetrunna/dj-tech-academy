@@ -1,0 +1,45 @@
+DJ TECH ACADEMY — LINUX PRACTICE CHECKLIST
+
+NAVIGATION
+[ ] pwd
+[ ] ls -lah
+[ ] cd
+[ ] mkdir -p
+
+FILES
+[ ] touch
+[ ] cp -a
+[ ] mv
+[ ] rm -i
+
+TEXT
+[ ] cat
+[ ] less
+[ ] grep
+[ ] head
+[ ] tail
+
+SYSTEM
+[ ] whoami
+[ ] id
+[ ] uname -a
+[ ] hostnamectl
+[ ] free -h
+[ ] df -h
+
+SERVICES AND LOGS
+[ ] systemctl --failed
+[ ] systemctl status <service>
+[ ] journalctl -u <service>
+
+NETWORKING
+[ ] ip addr
+[ ] ping -c 4 <host>
+[ ] ss -tulpn
+[ ] curl -I <url>
+
+SAFETY
+- Practice in a virtual machine or safe folder.
+- Verify paths and device names.
+- Maintain backups.
+- Scan only authorized systems.

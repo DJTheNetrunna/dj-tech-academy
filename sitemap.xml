@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://example.com/</loc></url>
+<url><loc>https://example.com/linux-commands.html</loc></url>
+<url><loc>https://example.com/courses.html</loc></url>
+<url><loc>https://example.com/projects.html</loc></url>
+<url><loc>https://example.com/earn-with-tech.html</loc></url>
+<url><loc>https://example.com/resources.html</loc></url>
+<url><loc>https://example.com/about.html</loc></url>
+<url><loc>https://example.com/contact.html</loc></url>
+<url><loc>https://example.com/courses/linux-essentials.html</loc></url>
+<url><loc>https://example.com/courses/bash-scripting.html</loc></url>
+<url><loc>https://example.com/courses/git-github.html</loc></url>
+<url><loc>https://example.com/courses/docker-basics.html</loc></url>
+<url><loc>https://example.com/courses/networking.html</loc></url>
+<url><loc>https://example.com/courses/web-servers.html</loc></url>
+<url><loc>https://example.com/courses/cloud-server.html</loc></url>
+<url><loc>https://example.com/courses/security-basics.html</loc></url>
+<url><loc>https://example.com/projects/home-server.html</loc></url>
+<url><loc>https://example.com/projects/first-website.html</loc></url>
+<url><loc>https://example.com/projects/nas.html</loc></url>
+<url><loc>https://example.com/projects/docker-host.html</loc></url>
+<url><loc>https://example.com/projects/cloud-vps.html</loc></url>
+<url><loc>https://example.com/projects/backup-system.html</loc></url>
+</urlset>
