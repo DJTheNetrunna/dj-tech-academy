@@ -26,7 +26,7 @@ if(contactForm)contactForm.addEventListener('submit',e=>{
  const data=new FormData(contactForm);
  const subject=encodeURIComponent(`DJ Tech Academy: ${data.get('topic')}`);
  const body=encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`);
- window.location.href=`mailto:contact@example.com?subject=${subject}&body=${body}`;
+ window.location.href=`mailto:austinejones37@gmail.com?subject=${subject}&body=${body}`;
 });
 document.querySelectorAll('.quiz-check').forEach(btn=>btn.addEventListener('click',()=>{
  const box=btn.closest('.quiz-question'),answer=box.dataset.answer,checked=box.querySelector('input:checked'),result=box.querySelector('.quiz-result');
