@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelector('.nav-links');
 
   const closeMenu = () => {
-    if (!menuBtn || !navLinks) return;
+    if (!menuBtn || !navLinks) return);
 
     navLinks.classList.remove('open');
     menuBtn.setAttribute('aria-expanded', 'false');
