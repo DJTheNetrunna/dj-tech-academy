@@ -1,0 +1,11 @@
+{
+  "name": "dj-tech-academy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --check assets/app.js && node --test tests/app.test.mjs && html-validate '*.html' 'courses/*.html' 'projects/*.html'"
+  },
+  "devDependencies": {
+    "html-validate": "11.10.0"
+  }
+}

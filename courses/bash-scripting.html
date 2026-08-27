@@ -3,41 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Automate repetitive technical work with variables, conditions, loops, functions, and scheduling.">
+<meta name="description" content="A complete practical Bash scripting course covering safe scripts, inputs, conditions, loops, functions, logging, and scheduling.">
 <meta name="theme-color" content="#071019">
 <title>Bash Scripting — DJ Tech Academy</title>
 <link rel="stylesheet" href="../assets/style.css">
-
 </head>
 <body>
-
 <header class="site-header">
   <div class="container nav">
     <a class="brand" href="../index.html">DJ <span>Tech Academy</span></a>
     <button class="menu-btn" type="button" aria-label="Open navigation">Menu</button>
-    <nav class="nav-links"><a class="" href="../index.html">Home</a><a class="" href="../linux-commands.html">Linux</a><a class="active" href="../courses.html">Courses</a><a class="" href="../projects.html">Projects</a><a class="" href="../earn-with-tech.html">Earn</a><a class="" href="../resources.html">Resources</a><a class="" href="../about.html">About</a><a class="" href="../contact.html">Contact</a></nav>
+    <nav class="nav-links"><a href="../index.html">Home</a><a href="../linux-commands.html">Linux</a><a class="active" href="../courses.html">Courses</a><a href="../projects.html">Projects</a><a href="../earn-with-tech.html">Earn</a><a href="../resources.html">Resources</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></nav>
   </div>
 </header>
+<main>
+<section class="page-hero"><div class="container">
+  <span class="eyebrow">Complete course · Intermediate</span>
+  <h1>Bash Scripting</h1>
+  <p>Turn repeatable terminal work into safe, readable automation. You will build a verified backup-report script with recovery-aware behavior and useful evidence.</p>
+  <div class="course-facts"><span>6 lessons</span><span>2–3 hours</span><span>1 portfolio lab</span><span>3-question quiz</span></div>
+</div></section>
 
+<section class="section"><div class="container lesson-shell">
+  <aside class="lesson-nav card" aria-label="Course lessons"><span class="tag">On this page</span><a href="#lesson-1">1. Safe script foundation</a><a href="#lesson-2">2. Inputs and arguments</a><a href="#lesson-3">3. Conditions and exits</a><a href="#lesson-4">4. Loops and files</a><a href="#lesson-5">5. Functions and logs</a><a href="#lesson-6">6. Scheduling safely</a><a href="#lab">Portfolio lab</a><a href="#quiz">Knowledge check</a></aside>
+  <div class="lesson-content">
+    <article class="lesson-module" id="lesson-1"><span class="tag">Lesson 1</span><h2>Start with a safe foundation</h2><p>A production-minded script should identify its interpreter, fail when an unhandled command fails, reject unset variables, and make pipelines report failures.</p><pre><code>#!/usr/bin/env bash
+set -Eeuo pipefail
 
-<main><section class="page-hero"><div class="container"><span class="eyebrow">Course roadmap · Intermediate</span><h1>Bash Scripting</h1><p>Automate repetitive technical work with variables, conditions, loops, functions, and scheduling.</p><div class="notice">This page contains the complete course structure and first lab direction. Additional lesson detail can be added without changing the site architecture.</div></div></section>
-<section class="section"><div class="container"><div class="grid-2">
-<div class="card"><span class="tag">Course outline</span><h2>6 lessons</h2><ol><li>Shell variables</li><li>Input and arguments</li><li>Conditions</li><li>Loops</li><li>Functions</li><li>Scheduling and logs</li></ol></div>
-<div class="card"><span class="tag">Portfolio project</span><h2>Build an automated backup report</h2><p>Document the goal, architecture, commands, screenshots, test results, troubleshooting, and lessons learned.</p><a class="btn primary" href="../projects.html">View projects</a></div>
+printf 'Running as %s on %s\n' "$USER" "$(hostname)"</code></pre><div class="use-grid"><div><span>Why it matters</span><p>Silent partial success creates unreliable backups and misleading reports.</p></div><div><span>Practice</span><p>Save as <code>system-report.sh</code>, make it executable, and run it from a test directory.</p></div></div></article>
+
+    <article class="lesson-module" id="lesson-2"><span class="tag">Lesson 2</span><h2>Accept inputs without guessing</h2><p>Arguments make a script reusable. Validate them before changing files, and quote every path so spaces do not split one value into several.</p><pre><code>source_dir="${1:-}"
+report_dir="${2:-./reports}"
+
+if [[ -z "$source_dir" ]]; then
+  printf 'Usage: %s SOURCE [REPORT_DIR]\n' "$0" &gt;&amp;2
+  exit 64
+fi
+
+mkdir -p -- "$report_dir"</code></pre><div class="notice">Never build destructive file commands from unchecked user input. Print the resolved scope before making changes.</div></article>
+
+    <article class="lesson-module" id="lesson-3"><span class="tag">Lesson 3</span><h2>Use conditions and meaningful exits</h2><p>Test prerequisites explicitly. Exit codes let people, schedulers, and monitoring systems distinguish success from failure.</p><pre><code>if [[ ! -d "$source_dir" ]]; then
+  printf 'Source directory not found: %s\n' "$source_dir" &gt;&amp;2
+  exit 66
+fi
+
+if ! command -v tar &gt;/dev/null 2&gt;&amp;1; then
+  printf 'Required command missing: tar\n' &gt;&amp;2
+  exit 69
+fi</code></pre><p>Use <code>[[ ... ]]</code> for Bash conditions, <code>&amp;&amp;</code> only for short dependent operations, and a full <code>if</code> block when the failure needs explanation.</p></article>
+
+    <article class="lesson-module" id="lesson-4"><span class="tag">Lesson 4</span><h2>Loop over safe, structured input</h2><p>Prefer null-delimited file lists when names may contain spaces or newlines. Avoid parsing <code>ls</code> output.</p><pre><code>file_count=0
+while IFS= read -r -d '' file; do
+  printf 'Found: %s\n' "$file"
+  ((file_count += 1))
+done &lt; &lt;(find "$source_dir" -type f -print0)
+
+printf 'Files discovered: %d\n' "$file_count"</code></pre><div class="use-grid"><div><span>Avoid</span><p><code>for file in $(find ...)</code> breaks on whitespace and shell expansion.</p></div><div><span>Verify</span><p>Create test files containing spaces, then confirm each appears exactly once.</p></div></div></article>
+
+    <article class="lesson-module" id="lesson-5"><span class="tag">Lesson 5</span><h2>Separate work into functions and logs</h2><p>Small functions make failure boundaries visible. A timestamped log records what happened without replacing real verification.</p><pre><code>timestamp() { date -u +'%Y-%m-%dT%H:%M:%SZ'; }
+log() { printf '%s %s\n' "$(timestamp)" "$*" | tee -a "$log_file"; }
+
+archive_source() {
+  local output=$1
+  tar -czf "$output" -C "$(dirname "$source_dir")" \
+    "$(basename "$source_dir")"
+}</code></pre><p>Do not place secrets, access tokens, or private file contents in logs. Record paths, counts, hashes, versions, and exit outcomes instead.</p></article>
+
+    <article class="lesson-module" id="lesson-6"><span class="tag">Lesson 6</span><h2>Schedule only after manual verification</h2><p>Run the script manually, test its failure paths, and use absolute paths before adding a user-level systemd timer or cron entry.</p><pre><code># Example cron entry: daily at 02:15
+15 2 * * * /home/user/bin/backup-report.sh \
+  /home/user/Documents /home/user/reports \
+  &gt;&gt;/home/user/reports/cron.log 2&gt;&amp;1</code></pre><div class="notice">A schedule is not proof of success. Review logs and perform a restore test. Backups that cannot be restored are not verified backups.</div></article>
+  </div>
+</div></section>
+
+<section class="section alt" id="lab"><div class="container"><span class="eyebrow">Portfolio lab</span><h2 class="section-title">Build a verified backup report</h2><p class="section-lead">Create a non-destructive script that archives a test directory and produces evidence another technician can review.</p><div class="steps">
+  <div class="step"><div><h3>Baseline and define scope</h3><p>Create a disposable source directory. Record its path, file count, total size, and the expected archive destination.</p></div></div>
+  <div class="step"><div><h3>Build the archive safely</h3><p>Validate arguments, create a timestamped <code>.tar.gz</code>, and refuse to continue when the source is missing.</p></div></div>
+  <div class="step"><div><h3>Generate evidence</h3><p>Write a report containing timestamps, source path, archive path, byte size, SHA-256 checksum, and command exit status.</p></div></div>
+  <div class="step"><div><h3>Test acceptance and rollback</h3><p>Extract the archive into a separate restore directory, compare file counts, and document how to remove test artifacts.</p></div></div>
+</div><div class="deliverable card"><span class="tag">Publishable evidence</span><h3>Your repository should include</h3><ul class="list-clean"><li>The script with comments and usage output</li><li>A README explaining scope, prerequisites, and safety boundaries</li><li>A sample report with private paths or secrets removed</li><li>Successful archive and restore-test output</li><li>Known limitations and rollback instructions</li></ul></div></div></section>
+
+<section class="section" id="quiz"><div class="container"><h2 class="section-title">Knowledge check</h2><div class="quiz">
+  <div class="quiz-question" data-answer="b"><h3>1. Why use <code>set -Eeuo pipefail</code>?</h3><div class="quiz-options"><label><input type="radio" name="bash-q1" value="a"><span>It makes every command run as root.</span></label><label><input type="radio" name="bash-q1" value="b"><span>It makes common script failures visible instead of silently continuing.</span></label><label><input type="radio" name="bash-q1" value="c"><span>It automatically backs up every changed file.</span></label></div><button class="btn quiz-check" type="button">Check answer</button><div class="quiz-result"></div></div>
+  <div class="quiz-question" data-answer="c"><h3>2. Which approach safely handles filenames containing spaces?</h3><div class="quiz-options"><label><input type="radio" name="bash-q2" value="a"><span>Loop over the output of <code>ls</code>.</span></label><label><input type="radio" name="bash-q2" value="b"><span>Use unquoted variables so Bash can split them.</span></label><label><input type="radio" name="bash-q2" value="c"><span>Use null-delimited input and quote path variables.</span></label></div><button class="btn quiz-check" type="button">Check answer</button><div class="quiz-result"></div></div>
+  <div class="quiz-question" data-answer="a"><h3>3. What proves a backup is usable?</h3><div class="quiz-options"><label><input type="radio" name="bash-q3" value="a"><span>A successful restore test with compared results.</span></label><label><input type="radio" name="bash-q3" value="b"><span>The archive file exists.</span></label><label><input type="radio" name="bash-q3" value="c"><span>The scheduled job was added.</span></label></div><button class="btn quiz-check" type="button">Check answer</button><div class="quiz-result"></div></div>
 </div></div></section>
-<section class="section alt"><div class="container"><h2 class="section-title">First lab</h2><div class="steps">
-<div class="step"><div><h3>Create a safe environment</h3><p>Use a virtual machine, spare computer, local container environment, or authorized cloud server.</p></div></div>
-<div class="step"><div><h3>Record the starting state</h3><p>Capture versions, configuration, expected result, and recovery method before making changes.</p></div></div>
-<div class="step"><div><h3>Complete one controlled task</h3><p>Apply the first topic, test the result, and write down the exact commands used.</p></div></div>
-<div class="step"><div><h3>Publish the evidence</h3><p>Create a short README showing what you built, how it works, and how you verified it.</p></div></div>
-</div></div></section></main>
 
+<section class="section course-completion"><div class="container"><div class="cta"><div><span class="tag">Local progress</span><h2>Finished the course and restore test?</h2><p>Mark this course complete on this device. You can change the status later.</p></div><button class="btn primary" type="button" data-course-complete="bash-scripting" aria-pressed="false">Mark course complete</button></div></div></section>
+</main>
 <footer class="footer">
   <div class="container footer-grid">
-    <div>
-      <a class="brand" href="../index.html">DJ <span>Tech Academy</span></a>
-      <p>Practical technology education built around real projects, professional workflows, and ethical income opportunities.</p>
-    </div>
+    <div><a class="brand" href="../index.html">DJ <span>Tech Academy</span></a><p>Practical technology education built around real projects, professional workflows, and ethical income opportunities.</p></div>
     <div><h4>Learn</h4><a href="../linux-commands.html">Linux Commands</a><a href="../courses.html">Courses</a><a href="../projects.html">Projects</a></div>
     <div><h4>Build</h4><a href="../resources.html">Resources</a><a href="../earn-with-tech.html">Earn With Tech</a><a href="../contact.html">Contact</a></div>
     <div><h4>Platform</h4><a href="../about.html">About</a><a href="../sitemap.xml">Sitemap</a><a href="../rss.xml">RSS</a></div>
@@ -45,6 +101,5 @@
   <div class="container footer-bottom">© <span data-year></span> DJ Tech Academy. Educational content only.</div>
 </footer>
 <script src="../assets/app.js"></script>
-
 </body>
 </html>
