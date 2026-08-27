@@ -3,58 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Project-driven courses in Linux, Bash, Git, Docker, networking, cloud, web servers, and security.">
+<meta name="description" content="Guided, project-driven learning paths in Linux, automation, infrastructure, networking, cloud, and defensive security.">
 <meta name="theme-color" content="#071019">
-<title>Courses — DJ Tech Academy</title>
+<title>Courses and Learning Paths — DJ Tech Academy</title>
 <link rel="stylesheet" href="assets/style.css">
-
 </head>
 <body>
-
 <header class="site-header">
   <div class="container nav">
     <a class="brand" href="index.html">DJ <span>Tech Academy</span></a>
     <button class="menu-btn" type="button" aria-label="Open navigation">Menu</button>
-    <nav class="nav-links"><a class="" href="index.html">Home</a><a class="" href="linux-commands.html">Linux</a><a class="active" href="courses.html">Courses</a><a class="" href="projects.html">Projects</a><a class="" href="earn-with-tech.html">Earn</a><a class="" href="resources.html">Resources</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a></nav>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="linux-commands.html">Linux</a><a class="active" href="courses.html">Courses</a><a href="projects.html">Projects</a><a href="earn-with-tech.html">Earn</a><a href="resources.html">Resources</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
   </div>
 </header>
+<main>
+<section class="page-hero"><div class="container">
+  <span class="eyebrow">Local-first learning dashboard</span>
+  <h1>Choose a path. Build proof.</h1>
+  <p>Follow a practical sequence or choose one course at a time. Your completion status stays in this browser—no account, tracking pixel, or server profile required.</p>
+  <div class="learning-dashboard card" aria-live="polite">
+    <div><span class="tag">Your progress</span><strong data-progress-summary>0 of 8 courses complete</strong><p data-progress-storage-note>Stored only on this device using local browser storage.</p></div>
+    <div class="dashboard-meter" aria-hidden="true"><span data-progress-fill></span></div>
+    <button class="btn secondary" type="button" data-reset-progress>Reset progress</button>
+  </div>
+</div></section>
 
+<section class="section alt"><div class="container">
+  <h2 class="section-title">Three guided learning paths</h2>
+  <p class="section-lead">Each path ends with a portfolio result you can explain, test, and recover.</p>
+  <div class="grid-3 learning-paths">
+    <article class="learning-path card"><span class="path-number">01</span><span class="tag">Foundation · 3 courses</span><h3>Linux Technician</h3><p>Learn the operating system, automate repeatable work, and document changes with Git.</p><ol><li><a href="courses/linux-essentials.html">Linux Essentials</a></li><li><a href="courses/bash-scripting.html">Bash Scripting</a></li><li><a href="courses/git-github.html">Git &amp; GitHub</a></li></ol><b>Outcome: a documented maintenance toolkit</b></article>
+    <article class="learning-path card"><span class="path-number">02</span><span class="tag">Infrastructure · 4 courses</span><h3>Server Builder</h3><p>Understand network traffic, deploy services, package applications, and operate a VPS.</p><ol><li><a href="courses/networking.html">Networking Fundamentals</a></li><li><a href="courses/web-servers.html">Web Servers</a></li><li><a href="courses/docker-basics.html">Docker Basics</a></li><li><a href="courses/cloud-server.html">Cloud Server Launch</a></li></ol><b>Outcome: a recoverable public service</b></article>
+    <article class="learning-path card"><span class="path-number">03</span><span class="tag">Operations · 3 courses</span><h3>Defensive Operator</h3><p>Build on Linux and networking fundamentals to reduce exposure and review evidence.</p><ol><li><a href="courses/linux-essentials.html">Linux Essentials</a></li><li><a href="courses/networking.html">Networking Fundamentals</a></li><li><a href="courses/security-basics.html">Defensive Security Basics</a></li></ol><b>Outcome: a verified hardening report</b></article>
+  </div>
+</div></section>
 
-<main><section class="page-hero"><div class="container"><span class="eyebrow">Structured curriculum</span><h1>Courses built around useful outcomes</h1><p>Use the completed lessons now and follow the published roadmaps as the remaining modules are expanded.</p></div></section>
-<section class="section"><div class="container"><div class="grid-3">
-<a class="card card-link" href="courses/linux-essentials.html"><div class="icon-box">🐧</div><span class="tag">Complete</span><h3>Linux Essentials</h3>
-<p>Master terminal navigation, files, permissions, packages, processes, services, and logs.</p><div class="course-meta"><span>Beginner</span><span>8 lessons</span></div></a>
+<section class="section"><div class="container">
+  <h2 class="section-title">Course catalog</h2>
+  <p class="section-lead">Start with Linux Essentials if you are new. Every course connects concepts to a lab, an evidence artifact, and a practical outcome.</p>
+  <div class="grid-3 course-catalog">
+    <a class="card card-link course-card" data-course-id="linux-essentials" href="courses/linux-essentials.html"><div class="course-card-top"><div class="icon-box">🐧</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Complete curriculum</span><h3>Linux Essentials</h3><p>Master terminal navigation, files, permissions, packages, processes, services, and logs.</p><div class="course-meta"><span>Beginner</span><span>8 lessons</span><span>2–3 hours</span></div></a>
+    <a class="card card-link course-card" data-course-id="bash-scripting" href="courses/bash-scripting.html"><div class="course-card-top"><div class="icon-box">⌨️</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Complete curriculum</span><h3>Bash Scripting</h3><p>Build safe scripts with inputs, conditions, loops, functions, logging, and scheduling.</p><div class="course-meta"><span>Intermediate</span><span>6 lessons</span><span>2–3 hours</span></div></a>
+    <a class="card card-link course-card" data-course-id="git-github" href="courses/git-github.html"><div class="course-card-top"><div class="icon-box">🌿</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Course roadmap</span><h3>Git &amp; GitHub</h3><p>Track code, collaborate safely, publish projects, and build a professional portfolio.</p><div class="course-meta"><span>Beginner</span><span>6 lessons</span><span>90 minutes</span></div></a>
+    <a class="card card-link course-card" data-course-id="docker-basics" href="courses/docker-basics.html"><div class="course-card-top"><div class="icon-box">📦</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Core lessons</span><h3>Docker Basics</h3><p>Run portable applications with images, containers, volumes, networks, and Compose.</p><div class="course-meta"><span>Intermediate</span><span>6 lessons</span><span>2 hours</span></div></a>
+    <a class="card card-link course-card" data-course-id="networking" href="courses/networking.html"><div class="course-card-top"><div class="icon-box">🌐</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Course roadmap</span><h3>Networking Fundamentals</h3><p>Understand IP, DNS, DHCP, ports, routing, firewalls, and troubleshooting.</p><div class="course-meta"><span>Beginner</span><span>7 lessons</span><span>2 hours</span></div></a>
+    <a class="card card-link course-card" data-course-id="web-servers" href="courses/web-servers.html"><div class="course-card-top"><div class="icon-box">🖥️</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Course roadmap</span><h3>Web Servers</h3><p>Deploy and troubleshoot Nginx or Apache with domains, TLS, logs, and backups.</p><div class="course-meta"><span>Intermediate</span><span>6 lessons</span><span>2 hours</span></div></a>
+    <a class="card card-link course-card" data-course-id="cloud-server" href="courses/cloud-server.html"><div class="course-card-top"><div class="icon-box">☁️</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Core lessons</span><h3>Cloud Server Launch</h3><p>Secure and deploy a public VPS using SSH, firewall rules, Nginx, Docker, and backups.</p><div class="course-meta"><span>Intermediate</span><span>7 lessons</span><span>3 hours</span></div></a>
+    <a class="card card-link course-card" data-course-id="security-basics" href="courses/security-basics.html"><div class="course-card-top"><div class="icon-box">🛡️</div><span class="course-status" data-course-status>Not complete</span></div><span class="tag">Course roadmap</span><h3>Defensive Security Basics</h3><p>Harden Linux, review logs, manage updates, validate exposure, and document authorization.</p><div class="course-meta"><span>Intermediate</span><span>7 lessons</span><span>2–3 hours</span></div></a>
+  </div>
+</div></section>
 
-<a class="card card-link" href="courses/bash-scripting.html"><div class="icon-box">⌨️</div><span class="tag">Core lessons</span><h3>Bash Scripting</h3>
-<p>Automate repetitive technical work with variables, conditions, loops, functions, and scheduling.</p><div class="course-meta"><span>Intermediate</span><span>6 lessons</span></div></a>
-
-<a class="card card-link" href="courses/git-github.html"><div class="icon-box">🌿</div><span class="tag">Roadmap</span><h3>Git &amp; GitHub</h3>
-<p>Track code, collaborate safely, publish projects, and build a professional portfolio.</p><div class="course-meta"><span>Beginner</span><span>6 lessons</span></div></a>
-
-<a class="card card-link" href="courses/docker-basics.html"><div class="icon-box">📦</div><span class="tag">Core lessons</span><h3>Docker Basics</h3>
-<p>Run portable applications with images, containers, volumes, networks, and Compose.</p><div class="course-meta"><span>Intermediate</span><span>6 lessons</span></div></a>
-
-<a class="card card-link" href="courses/networking.html"><div class="icon-box">🌐</div><span class="tag">Roadmap</span><h3>Networking Fundamentals</h3>
-<p>Understand IP, DNS, DHCP, ports, routing, firewalls, and troubleshooting.</p><div class="course-meta"><span>Beginner</span><span>7 lessons</span></div></a>
-
-<a class="card card-link" href="courses/web-servers.html"><div class="icon-box">🖥️</div><span class="tag">Roadmap</span><h3>Web Servers</h3>
-<p>Deploy and troubleshoot Nginx or Apache with domains, TLS, logs, and backups.</p><div class="course-meta"><span>Intermediate</span><span>6 lessons</span></div></a>
-
-<a class="card card-link" href="courses/cloud-server.html"><div class="icon-box">☁️</div><span class="tag">Core lessons</span><h3>Cloud Server Launch</h3>
-<p>Secure and deploy a public VPS using SSH, firewall rules, Nginx, Docker, and backups.</p><div class="course-meta"><span>Intermediate</span><span>7 lessons</span></div></a>
-
-<a class="card card-link" href="courses/security-basics.html"><div class="icon-box">🛡️</div><span class="tag">Roadmap</span><h3>Defensive Security Basics</h3>
-<p>Harden Linux, review logs, manage updates, validate exposure, and document authorization.</p><div class="course-meta"><span>Intermediate</span><span>7 lessons</span></div></a>
-</div></div></section>
-<section class="section"><div class="container"><div class="cta"><div><h2>Recommended order</h2><p>Linux Essentials → Bash or Git → Networking → Web Servers or Docker → Cloud Server → Defensive Security.</p></div><a class="btn primary" href="courses/linux-essentials.html">Start first course</a></div></div></section>
+<section class="section"><div class="container"><div class="cta"><div><span class="tag">Recommended first move</span><h2>Build your Linux foundation</h2><p>Complete Linux Essentials, then choose Bash for automation or Git for documented project work.</p></div><a class="btn primary" href="courses/linux-essentials.html">Start Linux Essentials</a></div></div></section>
 </main>
-
 <footer class="footer">
   <div class="container footer-grid">
-    <div>
-      <a class="brand" href="index.html">DJ <span>Tech Academy</span></a>
-      <p>Practical technology education built around real projects, professional workflows, and ethical income opportunities.</p>
-    </div>
+    <div><a class="brand" href="index.html">DJ <span>Tech Academy</span></a><p>Practical technology education built around real projects, professional workflows, and ethical income opportunities.</p></div>
     <div><h4>Learn</h4><a href="linux-commands.html">Linux Commands</a><a href="courses.html">Courses</a><a href="projects.html">Projects</a></div>
     <div><h4>Build</h4><a href="resources.html">Resources</a><a href="earn-with-tech.html">Earn With Tech</a><a href="contact.html">Contact</a></div>
     <div><h4>Platform</h4><a href="about.html">About</a><a href="sitemap.xml">Sitemap</a><a href="rss.xml">RSS</a></div>
@@ -62,6 +65,5 @@
   <div class="container footer-bottom">© <span data-year></span> DJ Tech Academy. Educational content only.</div>
 </footer>
 <script src="assets/app.js"></script>
-
 </body>
 </html>

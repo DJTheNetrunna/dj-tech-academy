@@ -96,6 +96,116 @@ document.addEventListener('DOMContentLoaded', () => {
     element.textContent = String(new Date().getFullYear());
   });
 
+  // Local-first course progress
+  const progressKey = 'dj-tech-academy-progress';
+  const completionButtons = [
+    ...document.querySelectorAll('[data-course-complete]'),
+  ];
+  const courseCards = [...document.querySelectorAll('[data-course-id]')];
+  const progressSummary = document.querySelector('[data-progress-summary]');
+  const progressFill = document.querySelector('[data-progress-fill]');
+  const resetProgress = document.querySelector('[data-reset-progress]');
+  const progressStorageNote = document.querySelector(
+    '[data-progress-storage-note]'
+  );
+  let memoryProgress = {};
+  let storageAvailable = true;
+
+  const showTemporaryProgressNotice = () => {
+    if (progressStorageNote) {
+      progressStorageNote.textContent =
+        'Browser storage is unavailable. Progress is temporary on this page.';
+    }
+  };
+
+  const readProgress = () => {
+    if (!storageAvailable) return { ...memoryProgress };
+
+    try {
+      const saved = window.localStorage.getItem(progressKey);
+      const parsed = saved ? JSON.parse(saved) : {};
+      memoryProgress =
+        parsed && typeof parsed === 'object' ? parsed : {};
+      return { ...memoryProgress };
+    } catch (error) {
+      storageAvailable = false;
+      showTemporaryProgressNotice();
+      console.warn('Course progress could not be read.', error);
+      return { ...memoryProgress };
+    }
+  };
+
+  const writeProgress = (progress) => {
+    memoryProgress = { ...progress };
+
+    try {
+      window.localStorage.setItem(progressKey, JSON.stringify(progress));
+      storageAvailable = true;
+      return true;
+    } catch (error) {
+      storageAvailable = false;
+      showTemporaryProgressNotice();
+      console.warn('Course progress could not be saved.', error);
+      return false;
+    }
+  };
+
+  const renderProgress = () => {
+    const progress = readProgress();
+
+    completionButtons.forEach((button) => {
+      const courseId = button.dataset.courseComplete;
+      const complete = Boolean(progress[courseId]);
+      button.setAttribute('aria-pressed', String(complete));
+      button.classList.toggle('completed', complete);
+      button.textContent = complete
+        ? '✓ Course complete — undo'
+        : 'Mark course complete';
+    });
+
+    courseCards.forEach((card) => {
+      const complete = Boolean(progress[card.dataset.courseId]);
+      const status = card.querySelector('[data-course-status]');
+      card.classList.toggle('completed', complete);
+      if (status) status.textContent = complete ? '✓ Complete' : 'Not complete';
+    });
+
+    if (progressSummary || progressFill) {
+      const total = courseCards.length || 8;
+      const completed = courseCards.filter((card) =>
+        Boolean(progress[card.dataset.courseId])
+      ).length;
+      if (progressSummary) {
+        progressSummary.textContent =
+          `${completed} of ${total} courses complete`;
+      }
+      if (progressFill) {
+        progressFill.style.width = `${(completed / total) * 100}%`;
+      }
+    }
+  };
+
+  completionButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const courseId = button.dataset.courseComplete;
+      const progress = readProgress();
+      progress[courseId] = !progress[courseId];
+      writeProgress(progress);
+      renderProgress();
+    });
+  });
+
+  resetProgress?.addEventListener('click', () => {
+    writeProgress({});
+    renderProgress();
+    resetProgress.textContent = 'Progress reset';
+    window.setTimeout(() => {
+      resetProgress.textContent = 'Reset progress';
+    }, 1400);
+  });
+
+  renderProgress();
+
   // Command search and filtering
   const search = document.querySelector('#commandSearch');
   const category = document.querySelector('#categoryFilter');
