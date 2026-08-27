@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0"><channel><title>DJ Tech Academy</title><link>https://example.com/</link><description>Practical technology education and projects.</description>
-<item><title>Linux Essentials Course</title><link>https://example.com/courses/linux-essentials.html</link><description>Beginner Linux course with labs and quiz.</description></item>
-<item><title>Essential Linux Commands</title><link>https://example.com/linux-commands.html</link><description>Searchable command guide with real-world uses.</description></item>
+<rss version="2.0"><channel><title>DJ Tech Academy</title><link>https://djthenetrunna.github.io/dj-tech-academy/</link><description>Practical technology education and projects.</description>
+<item><title>Linux Essentials Course</title><link>https://djthenetrunna.github.io/dj-tech-academy/courses/linux-essentials.html</link><description>Beginner Linux course with labs and quiz.</description></item>
+<item><title>Essential Linux Commands</title><link>https://djthenetrunna.github.io/dj-tech-academy/linux-commands.html</link><description>Searchable command guide with real-world uses.</description></item>
 </channel></rss>
